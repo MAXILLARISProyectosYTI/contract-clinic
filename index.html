@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Gestor de Contratos - Maxillaris</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #f5f5f5 0%, #e8e8e8 100%);
+            min-height: 100vh;
+        }
+
+        .pages-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+        .pages-header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 3px solid #637ec4;
+            background: white;
+            padding: 30px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .pages-header img {
+            max-width: 250px;
+            height: auto;
+            margin-bottom: 20px;
+        }
+
+        .pages-header h1 {
+            color: #2c3e50;
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 600;
+        }
+
+        .pages-header p {
+            color: #666;
+            font-size: 16px;
+        }
+
+        .pages-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 40px;
+        }
+
+        .page-card {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 25px;
+            transition: all 0.3s;
+            cursor: pointer;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .page-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 4px;
+            background: linear-gradient(90deg, #637ec4 0%, #e18cbf 100%);
+            transform: scaleX(0);
+            transition: transform 0.3s;
+        }
+
+        .page-card:hover::before {
+            transform: scaleX(1);
+        }
+
+        .page-card:hover {
+            border-color: #637ec4;
+            transform: translateY(-5px);
+            box-shadow: 0 8px 20px rgba(99, 126, 196, 0.25);
+        }
+
+        .page-card h3 {
+            color: #637ec4;
+            font-size: 20px;
+            margin-bottom: 12px;
+            font-weight: 600;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .page-card .page-icon {
+            font-size: 28px;
+        }
+
+        .page-card p {
+            color: #666;
+            font-size: 13px;
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        .page-card .page-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            padding-top: 15px;
+            border-top: 1px solid #f0f0f0;
+            font-size: 11px;
+            color: #999;
+        }
+
+        .add-page-section {
+            background: white;
+            border: 2px dashed #637ec4;
+            border-radius: 8px;
+            padding: 40px;
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .add-page-section h3 {
+            color: #637ec4;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+
+        .add-page-section p {
+            color: #666;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        .add-page-btn {
+            background: linear-gradient(135deg, #637ec4 0%, #e18cbf 100%);
+            color: white;
+            border: none;
+            padding: 14px 28px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 600;
+            transition: all 0.3s;
+            font-family: 'Arial', sans-serif;
+            display: inline-block;
+        }
+
+        .add-page-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(99, 126, 196, 0.4);
+        }
+
+        .empty-state {
+            text-align: center;
+            padding: 80px 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .empty-state-icon {
+            font-size: 80px;
+            margin-bottom: 20px;
+            opacity: 0.3;
+        }
+
+        .empty-state h2 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 24px;
+        }
+
+        .empty-state p {
+            color: #999;
+            font-size: 16px;
+        }
+
+        @media (max-width: 768px) {
+            .pages-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .pages-header h1 {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="pages-container">
+        <div class="pages-header">
+            <img src="https://arequipa.maxillaris.pe/aqp_nest/25562-6-7338355882.png" alt="Maxillaris Logo">
+            <h1>Gestor de Contratos</h1>
+            <p>Gestiona y accede a todos tus documentos de contratos</p>
+        </div>
+
+        <div id="pagesGrid" class="pages-grid">
+            <!-- Las páginas se cargarán dinámicamente aquí -->
+        </div>
+
+        <div id="emptyState" class="empty-state" style="display: none;">
+            <div class="empty-state-icon">📄</div>
+            <h2>No hay documentos disponibles</h2>
+            <p>Crea un nuevo archivo HTML en la carpeta del proyecto para que aparezca aquí</p>
+        </div>
+    </div>
+
+    <script>
+        // Lista de páginas conocidas (se actualizará automáticamente)
+        const knownPages = [
+            { name: 'Anexo de Cuotas', file: 'anexo-cuotas.html', icon: '📋', description: 'Cronograma de pagos y cuotas' },
+            { name: 'Consentimiento Informado', file: 'consentimiento.html', icon: '📝', description: 'Consentimiento informado para tratamiento odontológico' },
+            { name: 'Declaración de Conformidad', file: 'declaracion-conformidad.html', icon: '📱', description: 'Declaración de conformidad y uso del aplicativo' },
+            { name: 'Toma de Moldes', file: 'toma-moldes.html', icon: '🦷', description: 'Registro de toma de moldes dentales' },
+            { name: 'Política de Controles', file: 'politica-controles.html', icon: '📜', description: 'Política de controles (5 páginas)' },
+        ];
+
+        // Función para obtener el nombre del archivo sin extensión
+        function getFileName(file) {
+            return file.replace('.html', '').replace(/-/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+        }
+
+        // Función para cargar las páginas disponibles
+        function loadPages() {
+            const pagesGrid = document.getElementById('pagesGrid');
+            const emptyState = document.getElementById('emptyState');
+            
+            // Limpiar el grid
+            pagesGrid.innerHTML = '';
+
+            // Agregar páginas conocidas
+            knownPages.forEach(page => {
+                const card = createPageCard(page);
+                pagesGrid.appendChild(card);
+            });
+
+            // Intentar detectar otros archivos HTML (excepto index.html)
+            // Nota: Esto requiere un servidor para funcionar completamente
+            // Por ahora, usamos la lista conocida
+            
+            // Mostrar estado vacío si no hay páginas
+            if (knownPages.length === 0) {
+                pagesGrid.style.display = 'none';
+                emptyState.style.display = 'block';
+            } else {
+                pagesGrid.style.display = 'grid';
+                emptyState.style.display = 'none';
+            }
+        }
+
+        // Función para crear una tarjeta de página
+        function createPageCard(page) {
+            const card = document.createElement('a');
+            card.href = page.file;
+            card.className = 'page-card';
+            card.innerHTML = `
+                <h3>
+                    <span class="page-icon">${page.icon}</span>
+                    ${page.name}
+                </h3>
+                <p>${page.description || 'Documento de contrato'}</p>
+                <div class="page-meta">
+                    <span>📄 ${page.file}</span>
+                    <span>→</span>
+                </div>
+            `;
+            return card;
+        }
+
+        // Función para actualizar la lista de páginas
+        function refreshPages() {
+            // En un entorno real, esto haría una petición al servidor
+            // Por ahora, recargamos la página
+            loadPages();
+            alert('Lista actualizada. Si agregaste un nuevo archivo HTML, asegúrate de agregarlo a la lista en el código.');
+        }
+
+        // Cargar páginas al iniciar
+        document.addEventListener('DOMContentLoaded', loadPages);
+
+        // Detectar cambios en la URL (para cuando se agreguen nuevos archivos)
+        // Nota: En producción, esto requeriría un backend o un sistema de archivos
+    </script>
+</body>
+</html>
+

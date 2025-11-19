@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Política de Controles - Maxillaris</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: 'Georgia', 'Times New Roman', serif;
+            background: #f5f5f5;
+            padding: 20px;
+        }
+
+        .page {
+            max-width: 210mm;
+            width: 100%;
+            margin: 0 auto 20px auto;
+            background: white;
+            padding: 15mm;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            min-height: 297mm;
+            page-break-after: always;
+        }
+
+        .page:last-child {
+            page-break-after: auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 15px;
+            border-bottom: 2px solid #637ec4;
+            padding-bottom: 12px;
+        }
+
+        .logo {
+            max-width: 180px;
+            margin-bottom: 8px;
+        }
+
+        .title {
+            color: #2c3e50;
+            font-size: 18px;
+            font-weight: 600;
+            margin-top: 8px;
+            letter-spacing: 1px;
+        }
+
+        .page-number {
+            text-align: right;
+            font-size: 10px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .content-section {
+            margin-bottom: 15px;
+        }
+
+        .content-text {
+            font-size: 12px;
+            line-height: 1.7;
+            color: #333;
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+
+        .content-text strong {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .section-title {
+            font-size: 14px;
+            font-weight: 600;
+            color: #637ec4;
+            margin-bottom: 10px;
+            margin-top: 15px;
+            padding-bottom: 5px;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        .subsection-title {
+            font-size: 13px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 8px;
+            margin-top: 12px;
+        }
+
+        ul, ol {
+            margin: 10px 0;
+            padding-left: 25px;
+        }
+
+        li {
+            font-size: 12px;
+            line-height: 1.7;
+            color: #333;
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+
+        .policy-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 11px;
+        }
+
+        .policy-table th {
+            background: #637ec4;
+            color: white;
+            padding: 8px 4px;
+            text-align: center;
+            font-weight: 600;
+            font-size: 10px;
+            border: 1px solid #333;
+        }
+
+        .policy-table td {
+            padding: 6px 4px;
+            border: 1px solid #333;
+            text-align: center;
+            vertical-align: middle;
+        }
+
+        .policy-table td:first-child {
+            text-align: left;
+            font-weight: 600;
+            background: #f9f9f9;
+        }
+
+        .policy-table td:last-child {
+            text-align: left;
+            font-size: 10px;
+        }
+
+        .checkmark {
+            color: #c0392b;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .checkmark-blue {
+            color: #2980b9;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .table-note {
+            font-size: 10px;
+            font-style: italic;
+            color: #666;
+            margin-top: 8px;
+            text-align: justify;
+        }
+
+        .footer {
+            margin-top: 20px;
+            padding-top: 10px;
+            border-top: 1px solid #e0e0e0;
+            text-align: center;
+            font-size: 10px;
+            color: #666;
+        }
+
+        .actions {
+            text-align: center;
+            margin-top: 20px;
+            padding: 20px;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 10mm;
+            }
+
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .page {
+                margin: 0;
+                padding: 10mm;
+                box-shadow: none;
+                page-break-after: always;
+            }
+
+            .page:last-child {
+                page-break-after: auto;
+            }
+
+            .actions {
+                display: none !important;
+            }
+
+            .page-actions {
+                display: none !important;
+            }
+
+            .policy-table {
+                font-size: 9px !important;
+                margin: 10px 0 !important;
+            }
+
+            .policy-table th {
+                padding: 5px 3px !important;
+                font-size: 9px !important;
+            }
+
+            .policy-table td {
+                padding: 4px 3px !important;
+                font-size: 9px !important;
+            }
+
+            .policy-table td:last-child {
+                font-size: 8px !important;
+            }
+
+            .table-note {
+                font-size: 9px !important;
+            }
+
+            .signature-section {
+                margin-top: 12px !important;
+                padding-top: 8px !important;
+                page-break-inside: avoid;
+            }
+
+            .signature-box {
+                height: 80px !important;
+            }
+
+            .signature-box[style*="width: 200px"][style*="height: 120px"] {
+                width: 150px !important;
+                max-width: 150px !important;
+                height: 80px !important;
+            }
+
+            .signature-box[style*="width: 80px"][style*="height: 120px"] {
+                width: 60px !important;
+                max-width: 60px !important;
+                height: 80px !important;
+            }
+
+            .signature-section label {
+                font-size: 9px !important;
+            }
+
+            .signature-section input[type="text"] {
+                font-size: 10px !important;
+            }
+
+            .signature-section > div > div {
+                margin-bottom: 6px !important;
+            }
+
+            input[type="text"] {
+                border: none !important;
+                border-bottom: 1px solid #333 !important;
+                background: transparent !important;
+            }
+
+            input:empty::before {
+                content: "No definido";
+                color: #999;
+            }
+
+            * {
+                -webkit-print-color-adjust: exact !important;
+                print-color-adjust: exact !important;
+            }
+        }
+
+        .signature-section {
+            margin-top: 20px;
+            padding-top: 15px;
+        }
+
+        .signature-box {
+            border: 2px solid #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+    </style>
+</head>
+<body>
+    <!-- Página 1 -->
+    <div class="page">
+        <div class="page-number">Página 1 de 4</div>
+        <div class="header">
+            <img src="https://arequipa.maxillaris.pe/aqp_nest/25562-6-7338355882.png" alt="Maxillaris Logo" class="logo">
+            <div class="title">POLÍTICA DE CONTROLES</div>
+        </div>
+
+        <div class="content-section">
+            <div class="section-title">SERVICIO DE CONTROLES: POLÍTICAS, TÉRMINOS Y CONDICIONES</div>
+            
+            <div class="subsection-title">GENERALIDADES</div>
+            <ul>
+                <li>El costo del Tratamiento de Ortopedia Funcional es independiente del valor de los controles de seguimiento. Asimismo, si el paciente ha optado por financiar su tratamiento en cuotas, el valor de estas es igualmente independiente de los controles de seguimiento.</li>
+                <li>Cada tratamiento incluye un número limitado de aparatos ortopédicos. En caso de que se requiera aparatología adicional, esta generará un costo adicional, según lo especificado en el presupuesto correspondiente.</li>
+                <li>Si algún aparato ortopédico, como alineadores u otros dispositivos, se daña debido al uso normal del paciente, la política permite la sustitución del mismo dentro de los aparatos cubiertos por el tratamiento. De no ser posible, se deberá abonar el costo de un aparato adicional, conforme a los precios estipulados en el presupuesto del tratamiento.</li>
+            </ul>
+
+            <div class="subsection-title">IMPORTANCIA DE CONTROLES DE SEGUIMIENTO</div>
+            <ul>
+                <li>Permiten observar el correcto uso del aparato.</li>
+                <li>Ayudan a reconocer cambios tanto en el aparato como en la boca del paciente.</li>
+                <li>Previenen que el aparato esté sobre activado o que no se active con la frecuencia adecuada.</li>
+                <li>Facilitan la activación de piezas esenciales para girar y alinear los dientes chuecos.</li>
+                <li>En los niños, durante este proceso, es posible que muden sus dientes de leche, lo que requiere ajustar el aparato intraoral.</li>
+                <li>El retraso en este proceso compromete la eficacia de los resultados.</li>
+            </ul>
+
+            <div class="subsection-title">CARACTERÍSTICAS DE LOS CONTROLES DE SEGUIMIENTO</div>
+            <ul>
+                <li>Los Controles de Seguimiento tienen una duración promedio de entre 10 y 20 minutos, dependiendo del caso.</li>
+                <li>En cada Control de Seguimiento, el paciente deberá presentar su aparatología correspondiente (como aparatos de ortopedia, alineadores o MARPE), así como la llave respectiva.</li>
+                <li>Al finalizar el Control de Seguimiento, se programará la próxima cita del paciente.</li>
+            </ul>
+
+            <div class="subsection-title">POLÍTICAS DE CONTROLES DE SEGUIMIENTO</div>
+            <div class="content-text">
+                El siguiente documento es para poner en conocimiento las políticas de atenciones de controles que Maxillaris, Centro Odontológico, tiene vigentes para asegurar el mejor flujo de nuestros pacientes en sus tratamientos de ortopedia funcional.
+            </div>
+
+            <table class="policy-table">
+                <thead>
+                    <tr>
+                        <th>Atención</th>
+                        <th>AOFS</th>
+                        <th>Marpe</th>
+                        <th>Alineadores</th>
+                        <th>Apnea</th>
+                        <th>DTM</th>
+                        <th>Con Costo</th>
+                        <th>Sin Costo</th>
+                        <th>Condición</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Primer Control Semanal de Inicio de Tratamiento</td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td></td>
+                        <td></td>
+                        <td><span class="checkmark-blue">✓</span></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Control de Seguimiento</td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark-blue">✓</span></td>
+                        <td></td>
+                        <td></td>
+                    </tr>
+                    <tr>
+                        <td>Toma de Moldes para segundos aparatos</td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td></td>
+                        <td><span class="checkmark-blue">✓</span></td>
+                        <td>≤ 15 días Calendario del último Control de Seguimiento</td>
+                    </tr>
+                    <tr>
+                        <td>Cita de Urgencia</td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td></td>
+                        <td><span class="checkmark-blue">✓</span></td>
+                        <td>≤ 15 días Calendario del último Control de Seguimiento</td>
+                    </tr>
+                    <tr>
+                        <td>Instalación de Aparatología (ADFS, MARPE, Alineadores)</td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><span class="checkmark-blue">✓</span></td>
+                        <td>≤ 15 días Calendario del último Control de Seguimiento</td>
+                    </tr>
+                    <tr>
+                        <td>Terapias Específicas</td>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td></td>
+                        <td><span class="checkmark-blue">✓</span></td>
+                        <td>≤ 15 días Calendario del último Control de Seguimiento</td>
+                    </tr>
+                    <tr>
+                        <td>Revisiones Eventuales</td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td><span class="checkmark">✓</span></td>
+                        <td></td>
+                        <td><span class="checkmark-blue">✓</span></td>
+                        <td>≤ 15 días Calendario del último Control de Seguimiento</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="table-note">
+                <strong>*</strong> Cualquier atención > 15 días calendario, llevará a un adelanto del Control de Seguimiento, el cual tiene costo.
+            </div>
+
+            <div class="content-text" style="margin-top: 15px;">
+                El siguiente documento es para poner en conocimiento las políticas de atenciones de controles que Maxillaris, Centro Odontológico, tiene vigentes para asegurar el mejor flujo de nuestros pacientes en sus tratamientos.
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Maxillaris - Centro Odontológico Especializado</strong></p>
+            <p><strong>ODONTOLOGIA FUNCIONAL EIRL</strong></p>
+        </div>
+        <div class="page-actions" style="text-align: center; margin-top: 15px;">
+            <button class="btn btn-print" onclick="window.print()" style="background: #637ec4; color: white; padding: 8px 16px; border: none; border-radius: 5px; cursor: pointer; font-size: 14px;">🖨️ Imprimir / Guardar PDF</button>
+        </div>
+    </div>
+
+    <!-- Página 2 -->
+    <div class="page">
+        <div class="page-number">Página 2 de 4</div>
+        <div class="header">
+            <img src="https://arequipa.maxillaris.pe/aqp_nest/25562-6-7338355882.png" alt="Maxillaris Logo" class="logo">
+            <div class="title">POLÍTICA DE CONTROLES</div>
+        </div>
+
+        <div class="content-section">
+            <div class="section-title">Definición de cada tipo de Atención</div>
+
+            <div class="subsection-title">Primer Control Semanal de Inicio de Tratamiento</div>
+            <ul>
+                <li>El primer control semanal es una etapa fundamental para garantizar el éxito del tratamiento con Aparato de Ortopedia Funcional (AOF). Durante esta cita, se llevará a cabo una evaluación detallada del ajuste del aparato, con el fin de validar su eficacia y confirmar que no genere molestias ni dolor al paciente. En caso de ser necesario, se realizarán ajustes precisos para mejorar su comodidad y funcionalidad.</li>
+                <li>Adicionalmente, se instruirá al paciente en la activación correcta de los tornillos del AOF, asegurando que comprendan tanto la técnica como la frecuencia adecuada. Se brindarán también recomendaciones sobre el uso diario, el mantenimiento y la limpieza del aparato, con el objetivo de maximizar los resultados del tratamiento.</li>
+                <li>Es vital que el paciente siga todas las indicaciones proporcionadas y acuda puntualmente a los siguientes controles, donde se monitoreará su evolución y se ajustarán los procedimientos según sea necesario para asegurar el progreso óptimo del tratamiento.</li>
+            </ul>
+
+            <div class="subsection-title">Control de Seguimiento</div>
+            <ul>
+                <li>Se realiza cada 3 a 6 semanas, con el fin de evaluar el progreso del tratamiento, en esta cita se ajusta el Aparato Ortopédico para asegurarse de que funcione correctamente y no cause molestias. También se alivian las áreas que puedan generar incomodidad, y se refuerzan las recomendaciones sobre su uso, limpieza y mantenimiento.</li>
+                <li>Si el aparato necesita alguna modificación, se pueden realizar moldes, radiografías o escaneos para hacer los ajustes necesarios. La asistencia constante a estos controles es fundamental para garantizar el éxito del tratamiento y evitar cualquier retraso en los resultados esperados.</li>
+            </ul>
+
+            <div class="subsection-title">Toma de Moldes</div>
+            <ul>
+                <li>Durante las citas de toma de moldes, el higienista obtendrá modelos precisos de los maxilares del paciente, ya sea mediante una impresión tradicional con alginato o utilizando un escáner intraoral. Estos modelos son esenciales, ya que se utilizan para fabricar los aparatos ortopédicos funcionales personalizados, adaptados específicamente a las necesidades del paciente. Estos aparatos son una pieza clave del tratamiento, por lo que la exactitud en esta etapa es fundamental. Las tomas de molde se pueden realizar el mismo día que se lleve a cabo un control de seguimiento o agendar en otra fecha según disponibilidad del paciente.</li>
+            </ul>
+
+            <div class="subsection-title">Cita de Urgencia</div>
+            <ul>
+                <li>Las citas de urgencia se programan cuando el paciente experimenta dolor o incomodidad relacionados con el uso del Aparato de Ortopedia Funcional (AOF). Para iniciar el proceso, el paciente debe enviar imágenes, videos y una descripción detallada del problema. Estas evidencias serán evaluadas por el médico tratante, quien decidirá si es necesario acudir a una atención presencial inmediata o si el problema puede ser resuelto mediante instrucciones a distancia. Este proceso asegura que las urgencias sean atendidas de manera rápida y eficiente, minimizando molestias innecesarias.</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p><strong>Maxillaris - Centro Odontológico Especializado</strong></p>
+            <p><strong>ODONTOLOGIA FUNCIONAL EIRL</strong></p>
+        </div>
+        <div class="page-actions" style="text-align: center; margin-top: 15px;">
+            <button class="btn btn-print" onclick="window.print()" style="background: #637ec4; color: white; padding: 8px 16px; border: none; border-radius: 5px; cursor: pointer; font-size: 14px;">🖨️ Imprimir / Guardar PDF</button>
+        </div>
+    </div>
+
+    <!-- Página 3 -->
+    <div class="page">
+        <div class="page-number">Página 3 de 4</div>
+        <div class="header">
+            <img src="https://arequipa.maxillaris.pe/aqp_nest/25562-6-7338355882.png" alt="Maxillaris Logo" class="logo">
+            <div class="title">POLÍTICA DE CONTROLES</div>
+        </div>
+
+        <div class="content-section">
+            <div class="subsection-title">Instalación de Aparatología</div>
+            <ul>
+                <li>En la cita de instalación de aparatología, se procederá a la colocación del Aparato de Ortopedia Funcional (AOF) en la boca del paciente. Durante este proceso, se verificará que el AOF cumpla con todas las especificaciones requeridas, asegurándose de que haga contacto en las zonas específicas y no genere molestias ni alteraciones en la oclusión que no hayan sido planificadas. Además, se confirmará que el aparato incluya todos los accesorios necesarios para alcanzar los objetivos del tratamiento de manera efectiva.</li>
+            </ul>
+
+            <div class="subsection-title">Terapias Específicas</div>
+            <div class="content-text">
+                <p>Las terapias específicas se utilizan en el tratamiento del dolor orofacial y la disfunción temporomandibular, con el objetivo de aliviar síntomas y mejorar la función mandibular. Entre las técnicas más comunes se encuentran:</p>
+            </div>
+            <ul>
+                <li><strong>Terapia Neural:</strong> Una técnica que utiliza inyecciones de anestésicos locales para tratar el dolor crónico y las disfunciones asociadas.</li>
+                <li><strong>TENS (Estimulación Eléctrica Nerviosa Transcutánea):</strong> Un método que utiliza impulsos eléctricos de baja frecuencia para aliviar el dolor.</li>
+                <li><strong>Ultrasonido:</strong> Aplicación de ondas sonoras para calentar los tejidos profundos y promover la cicatrización y el alivio del dolor.</li>
+                <li><strong>Láser:</strong> Uso de luz láser para reducir la inflamación y estimular la reparación de los tejidos.</li>
+                <li><strong>Aguja Seca:</strong> Técnica que implica la inserción de agujas en puntos gatillo para liberar la tensión muscular.</li>
+                <li><strong>Aguja Húmeda:</strong> Similar a la aguja seca, pero con la adición de soluciones para tratar el dolor y mejorar la función.</li>
+            </ul>
+            <div class="content-text" style="margin-top: 10px;">
+                <p>Estas terapias son parte integral de un enfoque multidisciplinario para el tratamiento del dolor orofacial y las disfunciones temporomandibulares, buscando siempre el bienestar del paciente.</p>
+            </div>
+
+            <div class="subsection-title">Revisiones Eventuales</div>
+            <ul>
+                <li>Son citas programadas por los doctores con el propósito de llevar a cabo un seguimiento exhaustivo del tratamiento. Estas citas se realizan de manera ocasional, especialmente cuando el caso del paciente requiere un control estricto y un monitoreo más detallado de su progreso. Durante estas revisiones, se evaluarán los avances, se realizarán los ajustes necesarios y se abordarán cualquier inquietud que pueda surgir, garantizando así la efectividad del tratamiento a lo largo del tiempo.</li>
+            </ul>
+        </div>
+
+        <div class="footer">
+            <p><strong>Maxillaris - Centro Odontológico Especializado</strong></p>
+            <p><strong>ODONTOLOGIA FUNCIONAL EIRL</strong></p>
+        </div>
+        <div class="page-actions" style="text-align: center; margin-top: 15px;">
+            <button class="btn btn-print" onclick="window.print()" style="background: #637ec4; color: white; padding: 8px 16px; border: none; border-radius: 5px; cursor: pointer; font-size: 14px;">🖨️ Imprimir / Guardar PDF</button>
+        </div>
+    </div>
+
+    <!-- Página 4 -->
+    <div class="page">
+        <div class="page-number">Página 4 de 4</div>
+        <div class="header">
+            <img src="https://arequipa.maxillaris.pe/aqp_nest/25562-6-7338355882.png" alt="Maxillaris Logo" class="logo">
+            <div class="title">POLÍTICA DE CONTROLES</div>
+        </div>
+
+        <div class="content-section">
+            <div class="section-title">Política de Controles de OFM</div>
+
+            <ol style="padding-left: 25px; margin: 10px 0;">
+                <li style="margin-bottom: 15px;">
+                    <strong>Primer Control Gratuito:</strong> Tras iniciar tu Tratamiento de OFM, se programan los controles de seguimiento. El primer control, que debe realizarse dentro de los primeros 7 días hábiles (lunes a sábado), es completamente gratuito. Este control no es reprogramable; en caso de reprogramación, se aplicará el costo estándar del servicio de Control de Seguimiento.
+                </li>
+                <li style="margin-bottom: 15px;">
+                    <strong>Pago Anticipado:</strong> Todos los controles de seguimiento de OFM deben ser pagados en su totalidad y de manera anticipada, es decir, como máximo un día antes de la cita programada. Esta medida se implementa para asegurar una adecuada gestión de la agenda, permitiendo la organización eficiente de los turnos y garantizando la disponibilidad de atención para todos los pacientes. No se aceptarán pagos presenciales el día de la cita.
+                </li>
+                <li style="margin-bottom: 15px;">
+                    <strong>Tolerancia para las Atenciones:</strong> El tiempo máximo de tolerancia es de 5 minutos, según el horario agendado en nuestro sistema. Pasados los 5 minutos, por respeto al siguiente paciente, no se podrá realizar la atención, a menos que alguno de los siguientes turnos esté disponible y el paciente esté dispuesto a aguardar a ser atendido en dicho turno.
+                </li>
+                <li style="margin-bottom: 15px;">
+                    <strong>Costos de Control de Seguimiento:</strong> El costo del Control de Seguimiento está especificado en el contrato y/o presupuesto firmado por el paciente o apoderado y se mantendrá en el mismo valor hasta el término del tratamiento.
+                </li>
+                <li style="margin-bottom: 15px;">
+                    <strong>Reprogramación:</strong> Para llevar a cabo una reprogramación de fecha, es decir hacer un cambio de fecha y horario de atención, deberá ser solicitado (dentro del horario laboral) con un mínimo de 6hrs de anticipación sobre la cita previamente agendada.
+                </li>
+                <li style="margin-bottom: 15px;">
+                    <strong>Penalidad por Inasistencia:</strong> Dado que los cupos son limitados, si el paciente reprograma su Control de Seguimiento con un aviso inferior a 6 horas, se aplicará una penalidad del 50% del costo del servicio de Control de Seguimiento.
+                </li>
+                <li style="margin-bottom: 15px;">
+                    <strong>Estacionamiento:</strong> Maxillaris ofrece estacionamiento limitado, sujeto a disponibilidad, para sus pacientes. Aunque no se puede garantizar un espacio, se solicitará el número de placa y la marca del vehículo para coordinar el acceso con el personal de seguridad.
+                </li>
+                <li style="margin-bottom: 15px;">
+                    <strong>Confirmación del Servicio:</strong> La confirmación del servicio de Controles de Seguimiento deberá realizarse al menos con un día de anticipación a la cita programada. Dicha confirmación se efectuará mediante el envío de los comprobantes de pago que acrediten el abono correspondiente al servicio. Los comprobantes de pago deben enviarse a los números de WhatsApp designados: <strong>+51 961483042</strong> o <strong>+51 915391369</strong>
+                </li>
+                <li style="margin-bottom: 15px;">
+                    <strong>Liberación de la Cita:</strong> Si el paciente realiza el pago del servicio de Controles, pero no confirma su asistencia enviando los comprobantes de pago a los números indicados con al menos un día de anticipación, la cita será liberada. Si el paciente no realiza el pago del servicio de Controles con al menos un día de anticipación, su cita será liberada.
+                </li>
+            </ol>
+
+            <div class="signature-section" style="margin-top: 30px; padding-top: 20px; border-top: 1px solid #333;">
+                <div style="display: flex; justify-content: space-between; gap: 30px; margin-bottom: 15px;">
+                    <!-- Grupo del Paciente (Izquierda) -->
+                    <div style="flex: 1; text-align: left;">
+                        <div style="display: flex; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                            <div style="flex: 0 0 200px;">
+                                <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                    <input type="text" id="firma-paciente" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                                </div>
+                                <div style="margin-bottom: 6px; text-align: center;">
+                                    <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL PACIENTE O REPRESENTANTE LEGAL</label>
+                                </div>
+                            </div>
+                            <div style="flex: 0 0 80px;">
+                                <div class="signature-box" style="max-width: 80px; width: 80px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                    <div style="font-size: 9px; color: #999; text-align: center; writing-mode: vertical-rl; text-orientation: mixed;">HUELLA</div>
+                                </div>
+                                <div style="margin-bottom: 6px; text-align: center;">
+                                    <label style="font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">HUELLA DACTILAR</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="font-size: 12px; margin-bottom: 12px;">
+                            <span><strong>DNI del Paciente:</strong></span> <input type="text" id="firma-dni" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                        </div>
+                        <div style="margin-bottom: 12px; font-size: 12px;">
+                            <span>Miraflores</span> <input type="text" id="fecha-dia" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 40px; text-align: center; display: inline-block; font-size: 12px;">
+                            <span>de</span> <input type="text" id="fecha-mes" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 120px; text-align: center; display: inline-block; font-size: 12px;">
+                            <span>del 20</span> <input type="text" id="fecha-anio" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 30px; text-align: center; display: inline-block; font-size: 12px;">
+                        </div>
+                        <div style="margin-bottom: 15px; font-size: 11px;">
+                            <p>(*) Parentesco en caso de firmar persona distinta del paciente (
+                            <input type="text" id="firma-parentesco" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 200px; display: inline-block; font-size: 11px; text-align: center; margin-top: 3px;">)</p>
+                        </div>
+                    </div>
+
+                    <!-- Grupo del Doctor/Representante Legal (Derecha) -->
+                    <div style="flex: 1; text-align: right;">
+                        <div style="display: flex; justify-content: flex-end; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                            <div style="flex: 0 0 200px;">
+                                <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                    <input type="text" id="firma-representante" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                                </div>
+                                <div style="margin-bottom: 6px; text-align: center;">
+                                    <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL REPRESENTANTE LEGAL DE LA EMPRESA</label>
+                                </div>
+                            </div>
+                        </div>
+                        <div style="font-size: 12px; margin-bottom: 12px; text-align: right;">
+                            <span><strong>DNI del Representante:</strong></span> <input type="text" id="firma-dni-representante" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Maxillaris - Centro Odontológico Especializado</strong></p>
+            <p><strong>ODONTOLOGIA FUNCIONAL EIRL</strong></p>
+        </div>
+        <div class="page-actions" style="text-align: center; margin-top: 15px;">
+            <button class="btn btn-print" onclick="window.print()" style="background: #637ec4; color: white; padding: 8px 16px; border: none; border-radius: 5px; cursor: pointer; font-size: 14px;">🖨️ Imprimir / Guardar PDF</button>
+        </div>
+    </div>
+
+
+    <div class="actions">
+        <a href="index.html" class="btn" style="background: #e18cbf; color: white; text-decoration: none; display: inline-block; margin-right: 10px;">← Volver al Inicio</a>
+        <button class="btn btn-print" onclick="window.print()">Imprimir / Guardar PDF</button>
+    </div>
+
+    <script>
+        // Establecer fecha de firma automáticamente
+        window.addEventListener('DOMContentLoaded', function() {
+            const fecha = new Date();
+            const meses = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio',
+                          'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+            
+            const diaInput = document.getElementById('fecha-dia');
+            const mesInput = document.getElementById('fecha-mes');
+            const anioInput = document.getElementById('fecha-anio');
+
+            if (diaInput && !diaInput.value) {
+                diaInput.value = fecha.getDate().toString();
+            }
+            if (mesInput && !mesInput.value) {
+                mesInput.value = meses[fecha.getMonth()];
+            }
+            if (anioInput && !anioInput.value) {
+                anioInput.value = fecha.getFullYear().toString().slice(-2);
+            }
+        });
+
+        // Preparar para impresión: llenar campos vacíos con "No definido"
+        function prepararParaImpresion() {
+            const inputs = document.querySelectorAll('#firma-paciente, #firma-dni, #firma-parentesco, #firma-representante, #firma-dni-representante, #fecha-dia, #fecha-mes, #fecha-anio');
+            inputs.forEach(input => {
+                if (input && !input.value.trim()) {
+                    input.setAttribute('data-original-placeholder', input.placeholder);
+                    input.placeholder = 'No definido';
+                    input.value = 'No definido';
+                }
+            });
+        }
+
+        // Restaurar después de impresión
+        function restaurarDespuesImpresion() {
+            const inputs = document.querySelectorAll('#firma-paciente, #firma-dni, #firma-parentesco, #firma-representante, #firma-dni-representante, #fecha-dia, #fecha-mes, #fecha-anio');
+            inputs.forEach(input => {
+                if (input && input.value === 'No definido') {
+                    input.value = '';
+                    const originalPlaceholder = input.getAttribute('data-original-placeholder');
+                    if (originalPlaceholder) {
+                        input.placeholder = originalPlaceholder;
+                    }
+                }
+            });
+        }
+
+        // Eventos de impresión
+        window.addEventListener('beforeprint', prepararParaImpresion);
+        window.addEventListener('afterprint', restaurarDespuesImpresion);
+    </script>
+</body>
+</html>
+

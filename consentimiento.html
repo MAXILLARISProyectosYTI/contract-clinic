@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Consentimiento Informado - Maxillaris</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .container {
+            padding: 12mm !important;
+            max-width: 210mm !important;
+            min-height: 297mm !important;
+        }
+
+        .header {
+            margin-bottom: 12px !important;
+            padding-bottom: 8px !important;
+        }
+
+        .logo {
+            max-width: 180px !important;
+            margin-bottom: 8px !important;
+        }
+
+        .title {
+            font-size: 16px !important;
+            margin-top: 6px !important;
+            letter-spacing: 0.5px;
+        }
+
+        .consent-section {
+            margin-bottom: 10px;
+            padding: 6px 0;
+        }
+
+        .consent-text {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #333;
+            text-align: justify;
+            margin-bottom: 8px;
+        }
+
+        .consent-text strong {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            margin: 10px 0;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 0;
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: #637ec4;
+        }
+
+        .checkbox-item label {
+            font-size: 12px;
+            color: #333;
+            cursor: pointer;
+            flex: 1;
+        }
+
+        .signature-section {
+            margin-top: 15px;
+            padding-top: 10px;
+            border-top: 1px solid #333;
+        }
+
+        .signature-field {
+            margin-bottom: 10px;
+        }
+
+        .signature-field label {
+            display: block;
+            font-size: 11px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+        }
+
+        .signature-field input {
+            width: 100%;
+            padding: 4px;
+            border: none;
+            border-bottom: 1px solid #333;
+            font-size: 12px;
+            font-family: 'Arial', sans-serif;
+            background: transparent;
+        }
+
+        .signature-box {
+            border: 2px solid #333;
+            width: 100%;
+            max-width: 400px;
+            height: 70px;
+            margin: 0 auto 10px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .signature-box input {
+            border: none;
+            text-align: center;
+            width: 95%;
+            background: transparent;
+            font-size: 12px;
+        }
+
+        .inline-field {
+            display: inline-block;
+            margin: 0 4px;
+        }
+
+        .inline-field input {
+            border: none;
+            border-bottom: 1px solid #333;
+            padding: 2px 4px;
+            font-size: 12px;
+            background: transparent;
+        }
+
+        .footer {
+            margin-top: 12px !important;
+            padding-top: 8px !important;
+            font-size: 10px !important;
+        }
+
+        .load-data-btn {
+            display: inline-block;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 10mm;
+            }
+
+            .load-data-btn {
+                display: none !important;
+            }
+
+            .container {
+                padding: 10mm !important;
+                max-width: 100% !important;
+                min-height: 100% !important;
+            }
+
+            .header {
+                margin-bottom: 10px !important;
+                padding-bottom: 6px !important;
+            }
+
+            .logo {
+                max-width: 160px !important;
+            }
+
+            .title {
+                font-size: 15px !important;
+            }
+
+            .consent-section {
+                margin-bottom: 8px;
+            }
+
+            .consent-text {
+                font-size: 11px;
+                line-height: 1.5;
+                margin-bottom: 6px;
+            }
+
+            .checkbox-item {
+                page-break-inside: avoid;
+            }
+
+            .checkbox-item input[type="checkbox"] {
+                display: none;
+            }
+
+            .checkbox-item input[type="checkbox"]:checked + label::before {
+                content: "☑ ";
+                font-size: 13px;
+            }
+
+            .checkbox-item input[type="checkbox"]:not(:checked) + label::before {
+                content: "☐ ";
+                font-size: 13px;
+            }
+
+            .signature-section {
+                page-break-inside: avoid;
+                margin-top: 12px;
+            }
+
+            .signature-box {
+                height: 60px;
+            }
+
+            .signature-section > div {
+                gap: 20px !important;
+            }
+
+            .signature-box[style*="width: 200px"][style*="height: 120px"] {
+                width: 150px !important;
+                max-width: 150px !important;
+                height: 80px !important;
+            }
+
+            .signature-box[style*="width: 80px"][style*="height: 120px"] {
+                width: 60px !important;
+                max-width: 60px !important;
+                height: 80px !important;
+            }
+
+            .signature-section label {
+                font-size: 9px !important;
+            }
+
+            .signature-section input[type="text"] {
+                font-size: 10px !important;
+            }
+
+            .signature-section > div > div {
+                margin-bottom: 6px !important;
+            }
+
+            input[type="text"],
+            input[type="date"],
+            textarea {
+                border: none !important;
+                border-bottom: 1px solid #333 !important;
+                background: transparent !important;
+            }
+
+            .footer {
+                margin-top: 10px !important;
+                font-size: 9px !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://arequipa.maxillaris.pe/aqp_nest/25562-6-7338355882.png" alt="Maxillaris Logo" class="logo">
+            <div class="title">CONSENTIMIENTO INFORMADO PARA EL TRATAMIENTO ODONTOLÓGICO</div>
+        </div>
+
+        <div class="consent-section">
+            <div class="consent-text">
+                <strong>Yo</strong> <input type="text" class="inline-field" id="paciente-nombre" placeholder="Nombre completo" style="width: 300px;">
+                identificado con documento de identidad <strong>N°</strong> <input type="text" class="inline-field" id="paciente-dni" placeholder="DNI" style="width: 150px;">,
+                con domicilio <input type="text" class="inline-field" id="paciente-domicilio" placeholder="Dirección" style="width: 250px;">
+                autorizo al <strong>Dr.</strong> <input type="text" class="inline-field" id="doctor-nombre" placeholder="Nombre doctor" style="width: 220px;">
+                y al equipo que este último disponga en representación de <strong>ODONTOLOGIA FUNCIONAL EIRL</strong> a realizar el siguiente tratamiento: (si es mixto, marcar más de una opción)
+            </div>
+
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="tratamiento-ofm">
+                    <label for="tratamiento-ofm">Tratamiento de OFM</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="tratamiento-marpe">
+                    <label for="tratamiento-marpe">Tratamiento de MARPE</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="tratamiento-alineadores">
+                    <label for="tratamiento-alineadores">Tratamiento de alineadores</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="tratamiento-apnea">
+                    <label for="tratamiento-apnea">Tratamiento de APNEA</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="tratamiento-dtm">
+                    <label for="tratamiento-dtm">Tratamiento de DTM</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="tratamiento-otro">
+                    <label for="tratamiento-otro">Otro tratamiento:</label>
+                    <input type="text" id="tratamiento-otro-texto" placeholder="Especificar" style="flex: 1; border: none; border-bottom: 1px solid #333; padding: 2px 4px; font-size: 12px; background: transparent;">
+                </div>
+            </div>
+
+            <div class="consent-text" style="font-style: italic; color: #666; font-size: 11px; margin-top: 6px;">
+                (Si es menor de edad y firma en calidad de representante se tendrá que puntualizar en este item)
+            </div>
+        </div>
+
+        <div class="consent-section">
+            <div class="consent-text">
+                Asimismo, <strong>DECLARO</strong> que El Dr. <input type="text" class="inline-field" id="doctor-nombre-declaracion" placeholder="Nombre doctor" style="width: 220px;">
+                (en adelante <strong>CIRUJANO DENTISTA</strong>) me ha explicado en forma suficiente y adecuada en que consiste el tratamiento odontológico y me ha indicado así mismo cuáles son sus consecuencias, ventajas, riesgos, posibles complicaciones o molestias que puedan presentarse y me ha permitido hacer las preguntas necesarias, las cuales se me han respondido en forma satisfactoria.
+            </div>
+        </div>
+
+        <div class="consent-section">
+            <div class="consent-text">
+                Me ha señalado como los riesgos más comunes y frecuentes del tratamiento los siguientes: Manchas dentales o del esmalte, inflamación gingival o hiperplasia gingival, sensibilidad dentinal, pulpitis, caries, halitosis, asimetrías, cambio de perfil, aparición de espacios, recidiva dental y esquelética, entre otros.
+            </div>
+        </div>
+
+        <div class="consent-section">
+            <div class="consent-text">
+                Entiendo, por lo tanto, que en el curso del tratamiento pueden presentarse situaciones especiales que requieran procedimientos adicionales y autorizo la realización de los mismos, que el profesional tratante considere necesarios.
+            </div>
+        </div>
+
+        <div class="consent-section">
+            <div class="consent-text">
+                Por medio de la presente doy autorización al <strong>CIRUJANO DENTISTA</strong> para el uso de radiografías, fotografías, videos, modelos dentales obtenidos en el proceso de exámenes para el tratamiento activo y/o etapa de contención, con fines de interconsultas profesionales, investigación, educación y/o información general y acepto que las radiografías, fotografías, modelos y cualquier otra clase de registros de análisis y diagnósticos tomados a mi como su paciente, antes, durante y después del tratamiento, forman parte de la historia clínica la cual será manejo exclusivo de <strong>ODONTOLOGIA FUNCIONAL EIRL</strong>.
+            </div>
+        </div>
+
+        <div class="consent-section">
+            <div class="consent-text">
+                Comprendo las implicaciones del presente consentimiento, me encuentro en capacidad de expresarlo y dejo constancia que los espacios en blanco han sido completados antes de mi firma.
+            </div>
+        </div>
+
+        <div class="consent-section">
+            <div class="consent-text">
+                He comprendido lo explicado de forma clara, con un lenguaje sencillo, habiendo resuelto todas las dudas que se me han planteado, y la información complementaria que le he solicitado.
+            </div>
+        </div>
+
+        <div class="consent-section">
+            <div class="consent-text">
+                Para finalizar, puntualizo que en cualquier momento y sin necesidad de dar explicación puedo revocar este consentimiento; motivo por el cual estoy satisfecho con la información recibida y comprendo el alcance de este tratamiento, y por ello <strong>DOY MI CONSENTIMIENTO</strong> para que se practique el presente tratamiento señalado.
+            </div>
+        </div>
+
+        <div class="signature-section">
+            <div style="display: flex; justify-content: space-between; gap: 30px; margin-bottom: 15px;">
+                <!-- Grupo del Paciente (Izquierda) -->
+                <div style="flex: 1; text-align: left;">
+                    <div style="display: flex; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                        <div style="flex: 0 0 200px;">
+                            <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                <input type="text" id="firma-paciente" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL PACIENTE O REPRESENTANTE LEGAL</label>
+                            </div>
+                        </div>
+                        <div style="flex: 0 0 80px;">
+                            <div class="signature-box" style="max-width: 80px; width: 80px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                <div style="font-size: 9px; color: #999; text-align: center; writing-mode: vertical-rl; text-orientation: mixed;">HUELLA</div>
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">HUELLA DACTILAR</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="font-size: 12px; margin-bottom: 12px;">
+                        <span><strong>DNI del Paciente:</strong></span> <input type="text" id="firma-dni" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                    </div>
+                    <div style="margin-bottom: 12px; font-size: 12px;">
+                        <span>Miraflores</span> <input type="text" id="fecha-dia" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 40px; text-align: center; display: inline-block; font-size: 12px;">
+                        <span>de</span> <input type="text" id="fecha-mes" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 120px; text-align: center; display: inline-block; font-size: 12px;">
+                        <span>del 20</span> <input type="text" id="fecha-anio" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 30px; text-align: center; display: inline-block; font-size: 12px;">
+                    </div>
+                    <div style="margin-bottom: 15px; font-size: 11px;">
+                        (*) Parentesco en caso de firmar persona distinta del paciente (
+                        <input type="text" id="firma-parentesco" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 200px; display: inline-block; font-size: 11px; text-align: center; margin-top: 3px;">)
+                    </div>
+                </div>
+
+                <!-- Grupo del Doctor/Representante Legal (Derecha) -->
+                <div style="flex: 1; text-align: right;">
+                    <div style="display: flex; justify-content: flex-end; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                        <div style="flex: 0 0 200px;">
+                            <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                <input type="text" id="doctor-firma-nombre" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL REPRESENTANTE LEGAL DE LA EMPRESA</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="font-size: 12px; margin-bottom: 12px; text-align: right;">
+                        <span><strong>DNI del Representante:</strong></span> <input type="text" id="firma-dni-representante" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                    </div>
+                    <div style="margin-top: 15px; text-align: center;">
+                        <div class="consent-text" style="font-size: 11px; line-height: 1.5; text-align: justify;">
+                            El suscrito <strong>CIRUJANO DENTISTA</strong> deja constancia que ha explicado la naturaleza, propósito, ventajas, riesgos y alternativas del tratamiento señalado y que ha respondido a todas las preguntas formuladas por el paciente o persona responsable de este.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Maxillaris - Centro Odontológico Especializado</strong></p>
+            <p><strong>ODONTOLOGIA FUNCIONAL EIRL</strong></p>
+        </div>
+
+        <div style="text-align: center; margin: 10px 0; padding: 8px; background: #f0f0f0; border-radius: 4px;">
+            <button class="load-data-btn" onclick="cargarDatosJSON()" style="background: #637ec4; color: white; border: none; padding: 6px 12px; border-radius: 2px; cursor: pointer; font-size: 11px; margin: 3px; font-family: 'Arial', sans-serif;">Cargar Datos del JSON</button>
+            <button class="load-data-btn" onclick="limpiarDatos()" style="background: #c0392b; color: white; border: none; padding: 6px 12px; border-radius: 2px; cursor: pointer; font-size: 11px; margin: 3px; font-family: 'Arial', sans-serif;">Limpiar Todo</button>
+        </div>
+
+        <div class="actions">
+            <a href="index.html" class="btn" style="background: #e18cbf; color: white; text-decoration: none; display: inline-block; margin-right: 10px;">← Volver al Inicio</a>
+            <button class="btn btn-print" onclick="imprimir()">Imprimir / Guardar PDF</button>
+        </div>
+    </div>
+
+    <script>
+        // Sincronizar nombre del doctor
+        const doctorNombre = document.getElementById('doctor-nombre');
+        const doctorNombreDeclaracion = document.getElementById('doctor-nombre-declaracion');
+        const doctorFirmaNombre = document.getElementById('doctor-firma-nombre');
+
+        function sincronizarDoctor() {
+            const valor = doctorNombre.value;
+            if (doctorNombreDeclaracion) doctorNombreDeclaracion.value = valor;
+            if (doctorFirmaNombre) doctorFirmaNombre.value = valor;
+        }
+
+        if (doctorNombre) {
+            doctorNombre.addEventListener('input', sincronizarDoctor);
+        }
+
+        // Establecer fecha actual
+        const today = new Date();
+        const dayInput = document.getElementById('fecha-dia');
+        const yearInput = document.getElementById('fecha-anio');
+        const monthInput = document.getElementById('fecha-mes');
+        
+        const meses = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+        
+        if (dayInput && !dayInput.value) {
+            dayInput.value = today.getDate();
+        }
+        if (monthInput && !monthInput.value) {
+            monthInput.value = meses[today.getMonth()];
+        }
+        if (yearInput && !yearInput.value) {
+            yearInput.value = today.getFullYear().toString().substring(2);
+        }
+
+        // Datos de prueba embebidos
+        const datosPrueba = {
+            consentimiento: {
+                paciente: {
+                    nombre: "Juan Pérez García",
+                    dni: "12345678",
+                    tipoDocumento: "DNI",
+                    domicilio: "Av. Principal 123, Miraflores, Lima"
+                },
+                doctor: {
+                    nombre: "Dr. Carlos Rodríguez"
+                },
+                tratamientos: {
+                    ofm: true,
+                    marpe: true,
+                    alineadores: false,
+                    apnea: false,
+                    dtm: false,
+                    otro: false,
+                    otroEspecificar: ""
+                },
+                menorEdad: false,
+                riesgosAdicionales: "",
+                firmaPaciente: {
+                    dni: "12345678",
+                    parentesco: ""
+                },
+                firmaDoctor: "Dr. Carlos Rodríguez",
+                firmaDniRepresentante: "12345678",
+                fecha: {
+                    lugar: "Miraflores",
+                    dia: "15",
+                    anio: "24"
+                }
+            }
+        };
+
+        // Función para cargar datos
+        function cargarDatosJSON() {
+            try {
+                const consentimiento = datosPrueba.consentimiento;
+
+                function setValueSafe(id, value) {
+                    const element = document.getElementById(id);
+                    if (element) {
+                        element.value = value || '';
+                    }
+                }
+
+                function setCheckedSafe(id, checked) {
+                    const element = document.getElementById(id);
+                    if (element) {
+                        element.checked = checked || false;
+                    }
+                }
+
+                setValueSafe('paciente-nombre', consentimiento.paciente.nombre);
+                setValueSafe('paciente-dni', consentimiento.paciente.dni);
+                setValueSafe('paciente-domicilio', consentimiento.paciente.domicilio);
+                setValueSafe('doctor-nombre', consentimiento.doctor.nombre);
+                sincronizarDoctor();
+                
+                setCheckedSafe('tratamiento-ofm', consentimiento.tratamientos.ofm);
+                setCheckedSafe('tratamiento-marpe', consentimiento.tratamientos.marpe);
+                setCheckedSafe('tratamiento-alineadores', consentimiento.tratamientos.alineadores);
+                setCheckedSafe('tratamiento-apnea', consentimiento.tratamientos.apnea);
+                setCheckedSafe('tratamiento-dtm', consentimiento.tratamientos.dtm);
+                setCheckedSafe('tratamiento-otro', consentimiento.tratamientos.otro);
+                setValueSafe('tratamiento-otro-texto', consentimiento.tratamientos.otroEspecificar);
+                
+                setValueSafe('firma-dni', consentimiento.firmaPaciente.dni);
+                setValueSafe('firma-parentesco', consentimiento.firmaPaciente.parentesco);
+                setValueSafe('doctor-firma-nombre', consentimiento.firmaDoctor);
+                setValueSafe('firma-dni-representante', consentimiento.firmaDniRepresentante || '');
+                setValueSafe('fecha-dia', consentimiento.fecha.dia);
+                setValueSafe('fecha-anio', consentimiento.fecha.anio);
+                
+                alert('Datos cargados correctamente');
+            } catch (error) {
+                console.error('Error al cargar datos:', error);
+                alert('Error al cargar los datos: ' + error.message);
+            }
+        }
+
+        function limpiarDatos() {
+            const inputs = document.querySelectorAll('input[type="text"], textarea');
+            inputs.forEach(input => input.value = '');
+            const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+            checkboxes.forEach(checkbox => checkbox.checked = false);
+            
+            if (dayInput && !dayInput.value) dayInput.value = today.getDate();
+            if (monthInput && !monthInput.value) monthInput.value = meses[today.getMonth()];
+            if (yearInput && !yearInput.value) yearInput.value = today.getFullYear().toString().substring(2);
+        }
+
+        function prepararParaImpresion() {
+            const inputs = document.querySelectorAll('input[type="text"], input[type="date"], textarea');
+            inputs.forEach(input => {
+                if (!input.value || input.value.trim() === '') {
+                    input.setAttribute('data-empty', 'true');
+                    input.value = 'No definido';
+                    input.style.color = '#999';
+                    input.style.fontStyle = 'italic';
+                }
+            });
+        }
+
+        function restaurarDespuesImpresion() {
+            const inputs = document.querySelectorAll('input[type="text"], input[type="date"], textarea');
+            inputs.forEach(input => {
+                if (input.getAttribute('data-empty') === 'true') {
+                    input.value = '';
+                    input.removeAttribute('data-empty');
+                    input.style.color = '';
+                    input.style.fontStyle = '';
+                }
+            });
+        }
+
+        function imprimir() {
+            prepararParaImpresion();
+            setTimeout(() => window.print(), 100);
+        }
+
+        window.addEventListener('beforeprint', prepararParaImpresion);
+        window.addEventListener('afterprint', restaurarDespuesImpresion);
+    </script>
+</body>
+</html>

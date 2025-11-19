@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Anexo de Cuotas - Maxillaris</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .container {
+            display: flex;
+            flex-direction: column;
+            min-height: 297mm;
+        }
+
+        .content-wrapper {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .table-section {
+            flex: 1;
+        }
+
+        .signature-section {
+            margin-top: auto;
+            padding-top: 15px;
+            border-top: 1px solid #333;
+        }
+
+        .signature-box {
+            border: 2px solid #333;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 8mm;
+            }
+
+            .container {
+                padding: 8mm !important;
+                max-width: 100% !important;
+                display: flex !important;
+                flex-direction: column !important;
+                min-height: 100% !important;
+            }
+
+            .content-wrapper {
+                flex: 1 !important;
+                display: flex !important;
+                flex-direction: column !important;
+                min-height: 0 !important;
+            }
+
+            .table-section {
+                flex: 0 1 auto !important;
+            }
+
+            .header {
+                margin-bottom: 6px !important;
+                padding-bottom: 4px !important;
+            }
+
+            .logo {
+                max-width: 120px !important;
+            }
+
+            .title {
+                font-size: 12px !important;
+                margin-top: 3px !important;
+            }
+
+            .info-section {
+                margin-bottom: 6px !important;
+                padding: 6px !important;
+                gap: 6px !important;
+            }
+
+            .info-field {
+                margin-bottom: 3px !important;
+            }
+
+            .info-field label {
+                font-size: 8px !important;
+            }
+
+            .info-field input {
+                font-size: 9px !important;
+                padding: 3px !important;
+            }
+
+            .table-section {
+                margin: 6px 0 !important;
+            }
+
+            .section-title {
+                font-size: 10px !important;
+                margin-bottom: 4px !important;
+                padding-bottom: 3px !important;
+            }
+
+            table {
+                font-size: 8px !important;
+                margin-bottom: 4px !important;
+                border-collapse: collapse !important;
+            }
+
+            th {
+                padding: 2px 2px !important;
+                font-size: 8px !important;
+                line-height: 1.2 !important;
+            }
+
+            td {
+                padding: 2px 1px !important;
+                font-size: 8px !important;
+                line-height: 1.2 !important;
+            }
+
+            .input-cell {
+                padding: 1px 2px !important;
+                font-size: 8px !important;
+                line-height: 1.2 !important;
+            }
+
+            .total-row td {
+                padding: 3px 2px !important;
+                font-size: 9px !important;
+            }
+
+            .add-row-btn {
+                display: none !important;
+            }
+
+            .remove-btn {
+                display: none !important;
+            }
+
+            .signature-section {
+                margin-top: auto !important;
+                padding-top: 6px !important;
+                page-break-inside: avoid;
+            }
+
+            .signature-box {
+                height: 70px !important;
+            }
+
+            .signature-box[style*="width: 200px"][style*="height: 120px"] {
+                width: 130px !important;
+                max-width: 130px !important;
+                height: 70px !important;
+            }
+
+            .signature-box[style*="width: 80px"][style*="height: 120px"] {
+                width: 55px !important;
+                max-width: 55px !important;
+                height: 70px !important;
+            }
+
+            .signature-section label {
+                font-size: 8px !important;
+            }
+
+            .signature-section input[type="text"] {
+                font-size: 9px !important;
+            }
+
+            .signature-section > div > div {
+                margin-bottom: 4px !important;
+            }
+
+            .signature-section > div {
+                gap: 10px !important;
+                margin-bottom: 8px !important;
+            }
+
+            .signature-section > div > div[style*="flex: 1"] {
+                font-size: 9px !important;
+            }
+
+            .footer {
+                margin-top: 6px !important;
+                padding-top: 4px !important;
+                font-size: 8px !important;
+            }
+
+            .footer p {
+                margin: 2px 0 !important;
+            }
+
+            input[type="text"] {
+                border: none !important;
+                border-bottom: 1px solid #333 !important;
+                background: transparent !important;
+            }
+
+            input:empty::before {
+                content: "No definido";
+                color: #999;
+            }
+
+            .actions {
+                display: none !important;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://arequipa.maxillaris.pe/aqp_nest/25562-6-7338355882.png" alt="Maxillaris Logo" class="logo">
+            <div class="title">ANEXO - CRONOGRAMA DE PAGOS</div>
+        </div>
+
+        <div class="info-section">
+            <div class="info-field">
+                <label>Paciente:</label>
+                <input type="text" id="paciente" placeholder="Nombre completo del paciente">
+            </div>
+            <div class="info-field">
+                <label>DNI:</label>
+                <input type="text" id="dni" placeholder="Número de documento">
+            </div>
+            <div class="info-field">
+                <label>N° Contrato:</label>
+                <input type="text" id="contrato" placeholder="Número de contrato">
+            </div>
+            <div class="info-field">
+                <label>Fecha de Emisión:</label>
+                <input type="date" id="fecha" value="">
+            </div>
+        </div>
+
+        <div class="content-wrapper">
+            <div class="table-section">
+                <div class="section-title">DETALLE DE CUOTAS</div>
+                
+                <table id="paymentTable">
+                    <thead>
+                        <tr>
+                            <th style="width: 10%;">N°</th>
+                            <th style="width: 20%;">Fecha</th>
+                            <th style="width: 25%;">Valor</th>
+                            <th style="width: 35%;">Concepto</th>
+                            <th style="width: 10%;"></th>
+                        </tr>
+                    </thead>
+                    <tbody id="tableBody">
+                        <tr>
+                            <td>CUOTA 1</td>
+                            <td><input type="date" class="input-cell"></td>
+                            <td><input type="text" class="input-cell valor" placeholder="$ 0.00" oninput="calcularTotal()"></td>
+                            <td><input type="text" class="input-cell" value="Toma de moldes"></td>
+                            <td><button class="remove-btn" onclick="eliminarFila(this)">×</button></td>
+                        </tr>
+                        <tr>
+                            <td>CUOTA 2</td>
+                            <td><input type="date" class="input-cell"></td>
+                            <td><input type="text" class="input-cell valor" placeholder="$ 0.00" oninput="calcularTotal()"></td>
+                            <td><input type="text" class="input-cell" value="Tratamiento"></td>
+                            <td><button class="remove-btn" onclick="eliminarFila(this)">×</button></td>
+                        </tr>
+                        <tr>
+                            <td>CUOTA 3</td>
+                            <td><input type="date" class="input-cell"></td>
+                            <td><input type="text" class="input-cell valor" placeholder="$ 0.00" oninput="calcularTotal()"></td>
+                            <td><input type="text" class="input-cell" value="Tratamiento"></td>
+                            <td><button class="remove-btn" onclick="eliminarFila(this)">×</button></td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr class="total-row">
+                            <td colspan="2" style="text-align: right;">PAGO TOTAL:</td>
+                            <td colspan="3">$ <span id="totalAmount">0.00</span></td>
+                        </tr>
+                    </tfoot>
+                </table>
+
+                <button class="add-row-btn" onclick="agregarFila()">+ Agregar Cuota</button>
+            </div>
+        </div>
+
+        <div class="signature-section" style="padding-top: 15px; border-top: 1px solid #333;">
+            <div style="display: flex; justify-content: space-between; gap: 30px; margin-bottom: 15px;">
+                <!-- Grupo del Paciente (Izquierda) -->
+                <div style="flex: 1; text-align: left;">
+                    <div style="display: flex; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                        <div style="flex: 0 0 200px;">
+                            <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                <input type="text" id="firma-paciente" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL PACIENTE O REPRESENTANTE LEGAL</label>
+                            </div>
+                        </div>
+                        <div style="flex: 0 0 80px;">
+                            <div class="signature-box" style="max-width: 80px; width: 80px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                <div style="font-size: 9px; color: #999; text-align: center; writing-mode: vertical-rl; text-orientation: mixed;">HUELLA</div>
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">HUELLA DACTILAR</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="font-size: 12px; margin-bottom: 12px;">
+                        <span><strong>DNI del Paciente:</strong></span> <input type="text" id="firma-dni" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                    </div>
+                    <div style="margin-bottom: 12px; font-size: 12px;">
+                        <span>Miraflores</span> <input type="text" id="fecha-dia" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 40px; text-align: center; display: inline-block; font-size: 12px;">
+                        <span>de</span> <input type="text" id="fecha-mes" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 120px; text-align: center; display: inline-block; font-size: 12px;">
+                        <span>del 20</span> <input type="text" id="fecha-anio" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 30px; text-align: center; display: inline-block; font-size: 12px;">
+                    </div>
+                    <div style="margin-bottom: 15px; font-size: 11px; white-space: nowrap; overflow: hidden;">
+                        (*) Parentesco en caso de firmar persona distinta del paciente (<input type="text" id="firma-parentesco" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 200px; display: inline-block; font-size: 11px; text-align: center;">)
+                    </div>
+                </div>
+
+                <!-- Grupo del Doctor/Representante Legal (Derecha) -->
+                <div style="flex: 1; text-align: right;">
+                    <div style="display: flex; justify-content: flex-end; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                        <div style="flex: 0 0 200px;">
+                            <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                <input type="text" id="firma-representante" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL REPRESENTANTE LEGAL DE LA EMPRESA</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="font-size: 12px; margin-bottom: 12px; text-align: right;">
+                        <span><strong>DNI del Representante:</strong></span> <input type="text" id="firma-dni-representante" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Maxillaris - Centro Odontológico Especializado</strong></p>
+            <p><strong>ODONTOLOGIA FUNCIONAL EIRL</strong></p>
+            <p>Este documento forma parte integral del contrato de servicios odontológicos</p>
+        </div>
+
+        <div class="actions">
+            <a href="index.html" class="btn" style="background: #e18cbf; color: white; text-decoration: none; display: inline-block; margin-right: 10px;">← Volver al Inicio</a>
+            <button class="btn btn-print" onclick="window.print()">Imprimir / Guardar PDF</button>
+        </div>
+    </div>
+
+    <script>
+        // Establecer fecha actual
+        document.getElementById('fecha').valueAsDate = new Date();
+
+        // Establecer fecha de firma automáticamente
+        window.addEventListener('DOMContentLoaded', function() {
+            const fecha = new Date();
+            const meses = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 
+                          'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+            
+            const diaInput = document.getElementById('fecha-dia');
+            const mesInput = document.getElementById('fecha-mes');
+            const anioInput = document.getElementById('fecha-anio');
+
+            if (diaInput && !diaInput.value) {
+                diaInput.value = fecha.getDate().toString();
+            }
+            if (mesInput && !mesInput.value) {
+                mesInput.value = meses[fecha.getMonth()];
+            }
+            if (anioInput && !anioInput.value) {
+                anioInput.value = fecha.getFullYear().toString().slice(-2);
+            }
+        });
+
+        // Preparar para impresión: llenar campos vacíos con "No definido"
+        function prepararParaImpresion() {
+            const inputs = document.querySelectorAll('#firma-paciente, #firma-dni, #firma-parentesco, #firma-representante, #firma-dni-representante, #fecha-dia, #fecha-mes, #fecha-anio');
+            inputs.forEach(input => {
+                if (input && !input.value.trim()) {
+                    input.setAttribute('data-original-placeholder', input.placeholder);
+                    input.placeholder = 'No definido';
+                    input.value = 'No definido';
+                }
+            });
+        }
+
+        // Restaurar después de impresión
+        function restaurarDespuesImpresion() {
+            const inputs = document.querySelectorAll('#firma-paciente, #firma-dni, #firma-parentesco, #firma-representante, #firma-dni-representante, #fecha-dia, #fecha-mes, #fecha-anio');
+            inputs.forEach(input => {
+                if (input && input.value === 'No definido') {
+                    input.value = '';
+                    const originalPlaceholder = input.getAttribute('data-original-placeholder');
+                    if (originalPlaceholder) {
+                        input.placeholder = originalPlaceholder;
+                    }
+                }
+            });
+        }
+
+        // Eventos de impresión
+        window.addEventListener('beforeprint', prepararParaImpresion);
+        window.addEventListener('afterprint', restaurarDespuesImpresion);
+
+        let contadorCuotas = 3;
+
+        function agregarFila() {
+            contadorCuotas++;
+            const tbody = document.getElementById('tableBody');
+            const nuevaFila = document.createElement('tr');
+            
+            nuevaFila.innerHTML = `
+                <td>CUOTA ${contadorCuotas}</td>
+                <td><input type="date" class="input-cell"></td>
+                <td><input type="text" class="input-cell valor" placeholder="$ 0.00" oninput="calcularTotal()"></td>
+                <td><input type="text" class="input-cell" value="Tratamiento"></td>
+                <td><button class="remove-btn" onclick="eliminarFila(this)">×</button></td>
+            `;
+            
+            tbody.appendChild(nuevaFila);
+        }
+
+        function eliminarFila(btn) {
+            const fila = btn.closest('tr');
+            fila.remove();
+            renumerarFilas();
+            calcularTotal();
+        }
+
+        function renumerarFilas() {
+            const filas = document.querySelectorAll('#tableBody tr');
+            contadorCuotas = filas.length;
+            filas.forEach((fila, index) => {
+                fila.querySelector('td:first-child').textContent = `CUOTA ${index + 1}`;
+            });
+        }
+
+        function calcularTotal() {
+            const valores = document.querySelectorAll('.valor');
+            let total = 0;
+            
+            valores.forEach(input => {
+                const valor = parseFloat(input.value.replace(/[^0-9.]/g, '')) || 0;
+                total += valor;
+            });
+            
+            document.getElementById('totalAmount').textContent = total.toFixed(2);
+        }
+
+        // Formatear valores monetarios
+        document.addEventListener('input', function(e) {
+            if (e.target.classList.contains('valor')) {
+                let valor = e.target.value.replace(/[^0-9.]/g, '');
+                if (valor) {
+                    e.target.value = '$ ' + parseFloat(valor).toFixed(2);
+                }
+            }
+        });
+    </script>
+</body>
+</html>

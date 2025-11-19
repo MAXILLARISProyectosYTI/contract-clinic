@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Declaración de Conformidad y Uso del Aplicativo - Maxillaris</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .container {
+            padding: 12mm !important;
+            max-width: 210mm !important;
+            min-height: 297mm !important;
+        }
+
+        .header {
+            margin-bottom: 12px !important;
+            padding-bottom: 8px !important;
+        }
+
+        .logo {
+            max-width: 180px !important;
+            margin-bottom: 8px !important;
+        }
+
+        .title {
+            font-size: 16px !important;
+            margin-top: 6px !important;
+            letter-spacing: 0.5px;
+        }
+
+        .declaration-section {
+            margin-bottom: 10px;
+            padding: 6px 0;
+        }
+
+        .declaration-text {
+            font-size: 12px;
+            line-height: 1.6;
+            color: #333;
+            text-align: justify;
+            margin-bottom: 8px;
+        }
+
+        .declaration-text strong {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .checkbox-group {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 8px;
+            margin: 10px 0;
+        }
+
+        .checkbox-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 0;
+        }
+
+        .checkbox-item input[type="checkbox"] {
+            width: 18px;
+            height: 18px;
+            cursor: pointer;
+            accent-color: #637ec4;
+        }
+
+        .checkbox-item label {
+            font-size: 12px;
+            color: #333;
+            cursor: pointer;
+            flex: 1;
+        }
+
+        .signature-section {
+            margin-top: 15px;
+            padding-top: 10px;
+            border-top: 1px solid #333;
+        }
+
+        .signature-field {
+            margin-bottom: 10px;
+        }
+
+        .signature-field label {
+            display: block;
+            font-size: 11px;
+            font-weight: 600;
+            color: #2c3e50;
+            margin-bottom: 4px;
+            text-transform: uppercase;
+        }
+
+        .signature-field input {
+            width: 100%;
+            padding: 4px;
+            border: none;
+            border-bottom: 1px solid #333;
+            font-size: 12px;
+            font-family: 'Arial', sans-serif;
+            background: transparent;
+        }
+
+        .signature-box {
+            border: 2px solid #333;
+            width: 100%;
+            max-width: 400px;
+            height: 70px;
+            margin: 0 auto 10px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .signature-box input {
+            border: none;
+            text-align: center;
+            width: 95%;
+            background: transparent;
+            font-size: 12px;
+        }
+
+        .inline-field {
+            display: inline-block;
+            margin: 0 4px;
+        }
+
+        .inline-field input {
+            border: none;
+            border-bottom: 1px solid #333;
+            padding: 2px 4px;
+            font-size: 12px;
+            background: transparent;
+        }
+
+        .footer {
+            margin-top: 12px !important;
+            padding-top: 8px !important;
+            font-size: 10px !important;
+        }
+
+        .load-data-btn {
+            display: inline-block;
+            background: #637ec4;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+            font-size: 12px;
+            margin: 10px 5px;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .load-data-btn:hover {
+            background: #5568b3;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 10mm;
+            }
+
+            .load-data-btn {
+                display: none !important;
+            }
+
+            .container {
+                padding: 10mm !important;
+                max-width: 100% !important;
+                min-height: 100% !important;
+            }
+
+            .header {
+                margin-bottom: 10px !important;
+                padding-bottom: 6px !important;
+            }
+
+            .logo {
+                max-width: 160px !important;
+            }
+
+            .title {
+                font-size: 15px !important;
+            }
+
+            .declaration-section {
+                margin-bottom: 6px;
+            }
+
+            .declaration-text {
+                font-size: 10px;
+                line-height: 1.4;
+                margin-bottom: 4px;
+            }
+
+            .checkbox-item {
+                page-break-inside: avoid;
+            }
+
+            .checkbox-item input[type="checkbox"] {
+                display: none;
+            }
+
+            .checkbox-item input[type="checkbox"]:checked + label::before {
+                content: "☑ ";
+                font-size: 13px;
+            }
+
+            .checkbox-item input[type="checkbox"]:not(:checked) + label::before {
+                content: "☐ ";
+                font-size: 13px;
+            }
+
+            .signature-section {
+                page-break-inside: avoid;
+                margin-top: 12px;
+            }
+
+            .signature-box {
+                height: 50px !important;
+            }
+
+            .signature-section {
+                margin-top: 8px !important;
+                padding-top: 6px !important;
+            }
+
+            .signature-section > div {
+                gap: 20px !important;
+            }
+
+            .signature-box[style*="height: 120px"] {
+                height: 80px !important;
+            }
+
+            .signature-box[style*="width: 200px"][style*="height: 120px"] {
+                width: 150px !important;
+                max-width: 150px !important;
+                height: 80px !important;
+            }
+
+            .signature-box[style*="width: 80px"][style*="height: 120px"] {
+                width: 60px !important;
+                max-width: 60px !important;
+                height: 80px !important;
+            }
+
+            .signature-section label {
+                font-size: 9px !important;
+            }
+
+            .signature-section input[type="text"] {
+                font-size: 10px !important;
+            }
+
+            .signature-section > div > div {
+                margin-bottom: 6px !important;
+            }
+
+            input[type="text"],
+            input[type="date"],
+            textarea {
+                border: none !important;
+                border-bottom: 1px solid #333 !important;
+                background: transparent !important;
+            }
+
+            .footer {
+                margin-top: 10px !important;
+                font-size: 9px !important;
+            }
+
+            input:empty::before {
+                content: "No definido";
+                color: #999;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://arequipa.maxillaris.pe/aqp_nest/25562-6-7338355882.png" alt="Maxillaris Logo" class="logo">
+            <div class="title">DECLARACIÓN DE CONFORMIDAD Y USO DEL APLICATIVO</div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>Yo</strong> <input type="text" class="inline-field" id="paciente-nombre" placeholder="Nombre completo" style="width: 300px;">
+                identificado con documento de identidad <strong>N°</strong> <input type="text" class="inline-field" id="paciente-dni" placeholder="DNI" style="width: 150px;">,
+                con domicilio <input type="text" class="inline-field" id="paciente-domicilio" placeholder="Dirección" style="width: 250px;">,
+                declaro bajo juramento lo siguiente:
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>PRIMERO:</strong> Que he recibido de <strong>ODONTOLOGIA FUNCIONAL EIRL</strong> (en adelante "MAXILLARIS") el acceso a la plataforma digital denominada "MUNDO MAXILLARIS" (en adelante "EL APLICATIVO"), la cual es una plataforma digital que contiene contenido exclusivo y relevante sobre la Ortopedia Funcional de los Maxilares y el bienestar.
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>SEGUNDO:</strong> Que he sido informado y comprendo que <strong>EL APLICATIVO</strong> es una herramienta complementaria al tratamiento odontológico que recibo en <strong>MAXILLARIS</strong>, y que su uso es voluntario y no reemplaza las consultas presenciales ni el seguimiento médico necesario.
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>TERCERO:</strong> Que he sido informado sobre las características, funcionalidades y limitaciones de <strong>EL APLICATIVO</strong>, incluyendo pero no limitándose a:
+            </div>
+            <div class="checkbox-group">
+                <div class="checkbox-item">
+                    <input type="checkbox" id="info-contenido">
+                    <label for="info-contenido">Contenido educativo y material informativo</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="info-seguimiento">
+                    <label for="info-seguimiento">Herramientas de seguimiento del tratamiento</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="info-recordatorios">
+                    <label for="info-recordatorios">Recordatorios de citas y cuidados</label>
+                </div>
+                <div class="checkbox-item">
+                    <input type="checkbox" id="info-comunicacion">
+                    <label for="info-comunicacion">Canal de comunicación con el equipo médico</label>
+                </div>
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>CUARTO:</strong> Que acepto y me comprometo a utilizar <strong>EL APLICATIVO</strong> de manera responsable, adecuada y conforme a las instrucciones proporcionadas por <strong>MAXILLARIS</strong>, así como a mantener la confidencialidad de mis credenciales de acceso.
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>QUINTO:</strong> Que entiendo que <strong>EL APLICATIVO</strong> puede requerir actualizaciones periódicas y que <strong>MAXILLARIS</strong> se reserva el derecho de modificar, suspender o discontinuar el servicio del aplicativo en cualquier momento, sin previo aviso, sin que ello genere responsabilidad alguna.
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>SEXTO:</strong> Que comprendo que la información proporcionada a través de <strong>EL APLICATIVO</strong> tiene carácter informativo y educativo, y que en ningún caso reemplaza el diagnóstico, tratamiento o recomendaciones proporcionadas por el profesional de la salud durante las consultas presenciales.
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>SÉPTIMO:</strong> Que acepto que <strong>MAXILLARIS</strong> no se hace responsable por:
+            </div>
+            <div style="margin-left: 20px; margin-top: 8px;">
+                <div class="declaration-text" style="font-size: 11px;">
+                    a) El uso indebido o inadecuado que pueda hacer del aplicativo;<br>
+                    b) Los problemas técnicos, interrupciones o fallas en el funcionamiento del aplicativo;<br>
+                    c) La pérdida de información o datos debido a problemas técnicos;<br>
+                    d) Cualquier daño derivado del uso o imposibilidad de uso del aplicativo.
+                </div>
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>OCTAVO:</strong> Que he leído, comprendido y acepto los términos y condiciones de uso de <strong>EL APLICATIVO</strong>, así como las políticas de privacidad y protección de datos personales de <strong>MAXILLARIS</strong>.
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>NOVENO:</strong> Que autorizo a <strong>MAXILLARIS</strong> a utilizar los datos proporcionados a través de <strong>EL APLICATIVO</strong> para fines relacionados con mi tratamiento odontológico, seguimiento médico y mejora de los servicios, siempre en cumplimiento de la normativa vigente sobre protección de datos personales.
+            </div>
+        </div>
+
+        <div class="declaration-section">
+            <div class="declaration-text">
+                <strong>DÉCIMO:</strong> Que esta declaración es de carácter voluntario y que puedo revocar mi consentimiento en cualquier momento, sin que ello afecte la continuidad de mi tratamiento odontológico en <strong>MAXILLARIS</strong>.
+            </div>
+        </div>
+
+        <div class="signature-section">
+            <div style="display: flex; justify-content: space-between; gap: 30px; margin-bottom: 15px;">
+                <!-- Grupo del Paciente (Izquierda) -->
+                <div style="flex: 1; text-align: left;">
+                    <div style="display: flex; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                        <div style="flex: 0 0 200px;">
+                            <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center;">
+                                <input type="text" id="firma-paciente" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL PACIENTE O REPRESENTANTE LEGAL</label>
+                            </div>
+                        </div>
+                        <div style="flex: 0 0 80px;">
+                            <div class="signature-box" style="max-width: 80px; width: 80px; height: 120px; display: flex; align-items: center; justify-content: center;">
+                                <div style="font-size: 9px; color: #999; text-align: center; writing-mode: vertical-rl; text-orientation: mixed;">HUELLA</div>
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">HUELLA DACTILAR</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="font-size: 12px; margin-bottom: 12px;">
+                        <span><strong>DNI del Paciente:</strong></span> <input type="text" id="firma-dni" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                    </div>
+                    <div style="margin-bottom: 12px; font-size: 12px;">
+                        <span>Miraflores</span> <input type="text" id="fecha-dia" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 40px; text-align: center; display: inline-block; font-size: 12px;">
+                        <span>de</span> <input type="text" id="fecha-mes" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 120px; text-align: center; display: inline-block; font-size: 12px;">
+                        <span>del 20</span> <input type="text" id="fecha-anio" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 30px; text-align: center; display: inline-block; font-size: 12px;">
+                    </div>
+                    <div style="margin-bottom: 15px; font-size: 11px; white-space: nowrap; overflow: hidden;">
+                        (*) Parentesco en caso de firmar persona distinta del paciente (<input type="text" id="firma-parentesco" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 200px; display: inline-block; font-size: 11px; text-align: center;">)
+                    </div>
+                </div>
+
+                <!-- Grupo del Doctor/Representante Legal (Derecha) -->
+                <div style="flex: 1; text-align: right;">
+                    <div style="display: flex; justify-content: flex-end; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                        <div style="flex: 0 0 200px;">
+                            <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center;">
+                                <input type="text" id="firma-representante" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL REPRESENTANTE LEGAL DE LA EMPRESA</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="font-size: 12px; margin-bottom: 12px; text-align: right;">
+                        <span><strong>DNI del Representante:</strong></span> <input type="text" id="firma-dni-representante" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Maxillaris - Centro Odontológico Especializado</strong></p>
+            <p><strong>ODONTOLOGIA FUNCIONAL EIRL</strong></p>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px;">
+            <button class="load-data-btn" onclick="cargarDatosJSON()">Cargar Datos del JSON</button>
+            <button class="load-data-btn" onclick="limpiarTodo()" style="background: #e18cbf;">Limpiar Todo</button>
+            <button class="load-data-btn" onclick="window.print()" style="background: #2c3e50;">🖨️ Imprimir</button>
+            <a href="index.html" class="load-data-btn" style="background: #e18cbf; color: white; text-decoration: none; display: inline-block;">← Volver al Inicio</a>
+        </div>
+    </div>
+
+    <script>
+        // Datos de prueba embebidos
+        const datosPrueba = {
+            "declaracion": {
+                "paciente": {
+                    "nombre": "María González López",
+                    "dni": "87654321",
+                    "domicilio": "Av. Los Olivos 456, San Isidro, Lima"
+                },
+                "firmaPaciente": {
+                    "dni": "87654321",
+                    "parentesco": ""
+                },
+                "firmaRepresentante": "Dr. Carlos Rodríguez",
+                "firmaDniRepresentante": "12345678",
+                "fecha": {
+                    "lugar": "Miraflores",
+                    "dia": "20",
+                    "mes": "diciembre",
+                    "anio": "24"
+                },
+                "aceptaciones": {
+                    "infoContenido": true,
+                    "infoSeguimiento": true,
+                    "infoRecordatorios": true,
+                    "infoComunicacion": true
+                }
+            }
+        };
+
+        // Función para establecer valores de forma segura
+        function setValueSafe(id, value) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.value = value;
+            } else {
+                console.warn(`Elemento con ID "${id}" no encontrado`);
+            }
+        }
+
+        // Función para establecer checkboxes de forma segura
+        function setCheckedSafe(id, checked) {
+            const element = document.getElementById(id);
+            if (element) {
+                element.checked = checked;
+            } else {
+                console.warn(`Elemento con ID "${id}" no encontrado`);
+            }
+        }
+
+        // Función para cargar datos desde JSON
+        function cargarDatosJSON() {
+            try {
+                const datos = datosPrueba.declaracion;
+
+                // Datos del paciente
+                setValueSafe('paciente-nombre', datos.paciente.nombre);
+                setValueSafe('paciente-dni', datos.paciente.dni);
+                setValueSafe('paciente-domicilio', datos.paciente.domicilio);
+
+                // Firma
+                setValueSafe('firma-paciente', datos.paciente.nombre);
+                setValueSafe('firma-dni', datos.firmaPaciente.dni);
+                setValueSafe('firma-parentesco', datos.firmaPaciente.parentesco || '');
+                setValueSafe('firma-representante', datos.firmaRepresentante || '');
+                setValueSafe('firma-dni-representante', datos.firmaDniRepresentante || '');
+
+                // Fecha
+                setValueSafe('fecha-dia', datos.fecha.dia);
+                setValueSafe('fecha-mes', datos.fecha.mes);
+                setValueSafe('fecha-anio', datos.fecha.anio);
+
+                // Checkboxes
+                if (datos.aceptaciones) {
+                    setCheckedSafe('info-contenido', datos.aceptaciones.infoContenido || false);
+                    setCheckedSafe('info-seguimiento', datos.aceptaciones.infoSeguimiento || false);
+                    setCheckedSafe('info-recordatorios', datos.aceptaciones.infoRecordatorios || false);
+                    setCheckedSafe('info-comunicacion', datos.aceptaciones.infoComunicacion || false);
+                }
+
+                alert('Datos cargados correctamente');
+            } catch (error) {
+                console.error('Error al cargar datos:', error);
+                alert('Error al cargar datos: ' + error.message);
+            }
+        }
+
+        // Función para limpiar todos los campos
+        function limpiarTodo() {
+            if (confirm('¿Está seguro de que desea limpiar todos los campos?')) {
+                // Limpiar inputs de texto
+                const inputs = document.querySelectorAll('input[type="text"]');
+                inputs.forEach(input => input.value = '');
+
+                // Desmarcar checkboxes
+                const checkboxes = document.querySelectorAll('input[type="checkbox"]');
+                checkboxes.forEach(checkbox => checkbox.checked = false);
+
+                alert('Todos los campos han sido limpiados');
+            }
+        }
+
+        // Establecer fecha actual automáticamente
+        window.addEventListener('DOMContentLoaded', function() {
+            const fecha = new Date();
+            const meses = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 
+                          'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+            
+            const diaInput = document.getElementById('fecha-dia');
+            const mesInput = document.getElementById('fecha-mes');
+            const anioInput = document.getElementById('fecha-anio');
+
+            if (diaInput && !diaInput.value) {
+                diaInput.value = fecha.getDate().toString();
+            }
+            if (mesInput && !mesInput.value) {
+                mesInput.value = meses[fecha.getMonth()];
+            }
+            if (anioInput && !anioInput.value) {
+                anioInput.value = fecha.getFullYear().toString().slice(-2);
+            }
+        });
+
+        // Preparar para impresión: llenar campos vacíos con "No definido"
+        function prepararParaImpresion() {
+            const inputs = document.querySelectorAll('input[type="text"]');
+            inputs.forEach(input => {
+                if (!input.value.trim()) {
+                    input.setAttribute('data-original-placeholder', input.placeholder);
+                    input.placeholder = 'No definido';
+                    input.value = 'No definido';
+                }
+            });
+        }
+
+        // Restaurar después de impresión
+        function restaurarDespuesImpresion() {
+            const inputs = document.querySelectorAll('input[type="text"]');
+            inputs.forEach(input => {
+                if (input.value === 'No definido') {
+                    input.value = '';
+                    const originalPlaceholder = input.getAttribute('data-original-placeholder');
+                    if (originalPlaceholder) {
+                        input.placeholder = originalPlaceholder;
+                    }
+                }
+            });
+        }
+
+        // Eventos de impresión
+        window.addEventListener('beforeprint', prepararParaImpresion);
+        window.addEventListener('afterprint', restaurarDespuesImpresion);
+    </script>
+</body>
+</html>
+

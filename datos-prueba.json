@@ -1,0 +1,135 @@
+{
+  "consentimiento": {
+    "paciente": {
+      "nombre": "Juan Pérez García",
+      "dni": "12345678",
+      "tipoDocumento": "DNI",
+      "domicilio": "Av. Principal 123, Miraflores, Lima"
+    },
+    "doctor": {
+      "nombre": "Dr. Carlos Rodríguez"
+    },
+    "tratamientos": {
+      "ofm": true,
+      "marpe": true,
+      "alineadores": false,
+      "apnea": false,
+      "dtm": false,
+      "otro": false,
+      "otroEspecificar": ""
+    },
+    "menorEdad": false,
+    "riesgosAdicionales": "",
+    "firmaPaciente": {
+      "dni": "12345678",
+      "parentesco": ""
+    },
+    "firmaDoctor": "Dr. Carlos Rodríguez",
+    "fecha": {
+      "lugar": "Miraflores",
+      "dia": "15",
+      "año": "2024"
+    }
+  },
+  "anexoCuotas": {
+    "paciente": {
+      "nombre": "Juan Pérez García",
+      "dni": "12345678",
+      "numeroContrato": "CT-2024-001",
+      "fechaEmision": "2024-01-15"
+    },
+    "cuotas": [
+      {
+        "numero": 1,
+        "fecha": "2024-01-15",
+        "valor": 500.00,
+        "concepto": "Toma de moldes"
+      },
+      {
+        "numero": 2,
+        "fecha": "2024-02-15",
+        "valor": 800.00,
+        "concepto": "Tratamiento"
+      },
+      {
+        "numero": 3,
+        "fecha": "2024-03-15",
+        "valor": 800.00,
+        "concepto": "Tratamiento"
+      },
+      {
+        "numero": 4,
+        "fecha": "2024-04-15",
+        "valor": 800.00,
+        "concepto": "Tratamiento"
+      }
+    ]
+  },
+  "ejemplos": {
+    "consentimientoCompleto": {
+      "paciente": {
+        "nombre": "María González López",
+        "dni": "87654321",
+        "tipoDocumento": "DNI",
+        "domicilio": "Jr. Los Olivos 456, San Isidro, Lima"
+      },
+      "doctor": {
+        "nombre": "Dr. Ana Martínez"
+      },
+      "tratamientos": {
+        "ofm": false,
+        "marpe": false,
+        "alineadores": true,
+        "apnea": true,
+        "dtm": false,
+        "otro": true,
+        "otroEspecificar": "Ortodoncia lingual"
+      },
+      "menorEdad": true,
+      "riesgosAdicionales": "Paciente con historial de alergias a materiales dentales",
+      "firmaPaciente": {
+        "dni": "87654321",
+        "parentesco": "Madre"
+      },
+      "firmaDoctor": "Dr. Ana Martínez",
+      "fecha": {
+        "lugar": "San Isidro",
+        "dia": "20",
+        "año": "2024"
+      }
+    },
+    "consentimientoMinimo": {
+      "paciente": {
+        "nombre": "",
+        "dni": "",
+        "tipoDocumento": "",
+        "domicilio": ""
+      },
+      "doctor": {
+        "nombre": ""
+      },
+      "tratamientos": {
+        "ofm": false,
+        "marpe": false,
+        "alineadores": false,
+        "apnea": false,
+        "dtm": false,
+        "otro": false,
+        "otroEspecificar": ""
+      },
+      "menorEdad": false,
+      "riesgosAdicionales": "",
+      "firmaPaciente": {
+        "dni": "",
+        "parentesco": ""
+      },
+      "firmaDoctor": "",
+      "fecha": {
+        "lugar": "Miraflores",
+        "dia": "",
+        "año": ""
+      }
+    }
+  }
+}
+

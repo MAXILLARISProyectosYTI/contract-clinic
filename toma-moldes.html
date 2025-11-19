@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Solicitud de Toma de Moldes - Maxillaris</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .container {
+            padding: 12mm !important;
+            max-width: 210mm !important;
+            min-height: 297mm !important;
+        }
+
+        .header {
+            margin-bottom: 15px !important;
+            padding-bottom: 8px !important;
+        }
+
+        .logo {
+            max-width: 180px !important;
+            margin-bottom: 8px !important;
+        }
+
+        .title {
+            font-size: 18px !important;
+            margin-top: 8px !important;
+            letter-spacing: 0.5px;
+            text-align: center;
+            text-decoration: underline;
+            font-weight: 600;
+        }
+
+        .document-section {
+            margin-bottom: 12px;
+            padding: 8px 0;
+        }
+
+        .document-text {
+            font-size: 12px;
+            line-height: 1.7;
+            color: #333;
+            text-align: justify;
+            margin-bottom: 10px;
+        }
+
+        .document-text strong {
+            color: #2c3e50;
+            font-weight: 600;
+        }
+
+        .inline-field {
+            display: inline-block;
+            margin: 0 4px;
+        }
+
+        .inline-field input {
+            border: none;
+            border-bottom: 1px solid #333;
+            padding: 2px 4px;
+            font-size: 12px;
+            background: transparent;
+            min-width: 150px;
+        }
+
+        .inline-field input.long {
+            min-width: 300px;
+        }
+
+        .inline-field input.short {
+            min-width: 100px;
+        }
+
+        .inline-field input.very-short {
+            min-width: 50px;
+        }
+
+        .declaration-list {
+            margin: 10px 0;
+            padding-left: 20px;
+        }
+
+        .declaration-list li {
+            font-size: 12px;
+            line-height: 1.7;
+            color: #333;
+            margin-bottom: 8px;
+            text-align: justify;
+        }
+
+        .payment-section {
+            margin: 15px 0;
+        }
+
+        .payment-amount {
+            font-weight: 600;
+            color: #2c3e50;
+        }
+
+        .signature-section {
+            margin-top: 20px;
+            padding-top: 15px;
+        }
+
+        .signature-box {
+            border: 2px solid #333;
+            width: 100%;
+            max-width: 400px;
+            height: 80px;
+            margin: 0 auto 10px auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .signature-box input {
+            border: none;
+            text-align: center;
+            width: 95%;
+            background: transparent;
+            font-size: 12px;
+        }
+
+        .date-section {
+            text-align: right;
+            margin: 20px 0 15px 0;
+            font-size: 12px;
+            padding-right: 0;
+        }
+
+        .date-section input {
+            border: none;
+            border-bottom: 1px solid #333;
+            padding: 2px 4px;
+            font-size: 12px;
+            background: transparent;
+            text-align: center;
+        }
+
+        .footer {
+            margin-top: 12px !important;
+            padding-top: 8px !important;
+            font-size: 10px !important;
+        }
+
+        @media print {
+            @page {
+                size: A4;
+                margin: 10mm;
+            }
+
+            .container {
+                padding: 10mm !important;
+                max-width: 100% !important;
+                min-height: 100% !important;
+            }
+
+            .header {
+                margin-bottom: 12px !important;
+                padding-bottom: 6px !important;
+            }
+
+            .logo {
+                max-width: 160px !important;
+            }
+
+            .title {
+                font-size: 16px !important;
+            }
+
+            .document-text {
+                font-size: 11px !important;
+                line-height: 1.6 !important;
+                margin-bottom: 8px !important;
+            }
+
+            .declaration-list li {
+                font-size: 11px !important;
+                line-height: 1.6 !important;
+                margin-bottom: 6px !important;
+            }
+
+            .signature-box {
+                height: 70px !important;
+            }
+
+            .signature-section > div {
+                gap: 20px !important;
+            }
+
+            .signature-box[style*="width: 200px"][style*="height: 120px"] {
+                width: 150px !important;
+                max-width: 150px !important;
+                height: 80px !important;
+            }
+
+            .signature-box[style*="width: 80px"][style*="height: 120px"] {
+                width: 60px !important;
+                max-width: 60px !important;
+                height: 80px !important;
+            }
+
+            .signature-section label {
+                font-size: 9px !important;
+            }
+
+            .signature-section input[type="text"] {
+                font-size: 10px !important;
+            }
+
+            .signature-section > div > div {
+                margin-bottom: 6px !important;
+            }
+
+            input[type="text"],
+            input[type="date"] {
+                border: none !important;
+                border-bottom: 1px solid #333 !important;
+                background: transparent !important;
+            }
+
+            .footer {
+                margin-top: 10px !important;
+                font-size: 9px !important;
+            }
+
+            .actions {
+                display: none !important;
+            }
+
+            input:empty::before,
+            textarea:empty::before {
+                content: "No definido";
+                color: #999;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="https://arequipa.maxillaris.pe/aqp_nest/25562-6-7338355882.png" alt="Maxillaris Logo" class="logo">
+            <div class="title">SOLICITUD DE TOMA DE MOLDES</div>
+        </div>
+
+        <div class="document-section">
+            <div class="document-text">
+                <strong>Yo</strong> <input type="text" class="inline-field long" id="paciente-nombre" placeholder="Nombre completo">
+                identificado con <input type="text" class="inline-field short" id="tipo-documento" placeholder="tipo documento"> documento de identidad <strong>N°</strong> <input type="text" class="inline-field short" id="paciente-dni" placeholder="Número">
+                con domicilio <input type="text" class="inline-field long" id="paciente-domicilio" placeholder="Dirección completa">
+                (en adelante <strong>EL PACIENTE</strong>) autorizo al equipo médico de <strong>ODONTOLOGIA FUNCIONAL E.I.R.L</strong>, identificada con <strong>20600173694</strong> (en adelante <strong>MAXILLARIS</strong>) a realizar la toma de moldes a fin de poder realizar el tratamiento de ortopedia funcional.
+            </div>
+        </div>
+
+        <div class="document-section">
+            <div class="document-text">
+                <strong>Asimismo, declaro que:</strong>
+            </div>
+            <ul class="declaration-list">
+                <li>
+                    <strong>MAXILLARIS</strong> me ha explicado en forma suficiente y adecuada en que consiste <strong>LA TOMA DE MOLDES</strong>, señalando que el presente paso es primordial para poder iniciar el tratamiento de ortopedia funcional.
+                </li>
+            </ul>
+        </div>
+
+        <div class="document-section">
+            <div class="document-text">
+                <strong>Aunado a ello, solicito a:</strong>
+            </div>
+            <ul class="declaration-list">
+                <li>
+                    <strong>MAXILLARIS</strong> realice la "<strong>TOMA DE MOLDES</strong>" a fin de dar inicio al tratamiento de ortopedia funcional, motivo por el cual suscribo la presente solicitud tomando en consideración lo detallado en el presente documento.
+                </li>
+            </ul>
+        </div>
+
+        <div class="document-section payment-section">
+            <div class="document-text">
+                <strong>Dejo constancia de:</strong>
+            </div>
+            <ul class="declaration-list">
+                <li>
+                    Realizar el pago de <span class="payment-amount">$ <input type="text" class="inline-field very-short" id="monto-pago" placeholder="100.00" value="100.00"> (CIEN 00/100 DÓLARES)</span> por concepto de servicio de toma de moldes, teniendo en consideración que de iniciar o desistir del tratamiento de ortopedia funcional, el presente monto de dinero no estará sujeto a devolución por parte de <strong>MAXILLARIS</strong>.
+                </li>
+                <li>
+                    Tengo conocimiento que el presente pago no puede ser transferido para compensar y/o descontar otro tipo de servicio que brinda <strong>MAXILLARIS</strong>, siendo exclusivamente el pago para la <strong>TOMA DE MOLDES</strong>.
+                </li>
+            </ul>
+        </div>
+
+        <div class="date-section">
+            <span>Miraflores</span> <input type="text" id="fecha-dia" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 40px; text-align: center; display: inline-block; font-size: 12px;">
+            <span>de</span> <input type="text" id="fecha-mes" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 120px; text-align: center; display: inline-block; font-size: 12px;">
+            <span>del 20</span> <input type="text" id="fecha-anio" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 30px; text-align: center; display: inline-block; font-size: 12px;">
+        </div>
+
+        <div class="signature-section">
+            <div style="display: flex; justify-content: space-between; gap: 30px; margin-bottom: 15px;">
+                <!-- Grupo del Paciente (Izquierda) -->
+                <div style="flex: 1; text-align: left;">
+                    <div style="display: flex; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                        <div style="flex: 0 0 200px;">
+                            <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                <input type="text" id="firma-paciente" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL PACIENTE O REPRESENTANTE LEGAL</label>
+                            </div>
+                        </div>
+                        <div style="flex: 0 0 80px;">
+                            <div class="signature-box" style="max-width: 80px; width: 80px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                <div style="font-size: 9px; color: #999; text-align: center; writing-mode: vertical-rl; text-orientation: mixed;">HUELLA</div>
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 10px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">HUELLA DACTILAR</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="font-size: 12px; margin-bottom: 12px;">
+                        <span><strong>DNI del Paciente:</strong></span> <input type="text" id="firma-dni" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                    </div>
+                    <div style="margin-bottom: 15px; font-size: 11px;">
+                        (*) Parentesco en caso de firmar persona distinta del paciente (<br>
+                        <input type="text" id="firma-parentesco" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 200px; display: inline-block; font-size: 11px; text-align: center; margin-top: 3px;">)
+                    </div>
+                </div>
+
+                <!-- Grupo del Doctor/Representante Legal (Derecha) -->
+                <div style="flex: 1; text-align: right;">
+                    <div style="display: flex; justify-content: flex-end; gap: 15px; align-items: flex-start; margin-bottom: 10px;">
+                        <div style="flex: 0 0 200px;">
+                            <div class="signature-box" style="max-width: 200px; width: 200px; height: 120px; display: flex; align-items: center; justify-content: center; border: 2px solid #333;">
+                                <input type="text" id="firma-representante" placeholder="" style="border: none; text-align: center; width: 95%; background: transparent; font-size: 12px;">
+                            </div>
+                            <div style="margin-bottom: 6px; text-align: center;">
+                                <label style="font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.5px;">FIRMA DEL REPRESENTANTE LEGAL DE LA EMPRESA</label>
+                            </div>
+                        </div>
+                    </div>
+                    <div style="font-size: 12px; margin-bottom: 12px; text-align: right;">
+                        <span><strong>DNI del Representante:</strong></span> <input type="text" id="firma-dni-representante" placeholder="" style="border: none; border-bottom: 1px solid #333; padding: 2px 4px; width: 150px; display: inline-block; font-size: 12px; text-align: center; margin-left: 5px;">
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p><strong>Maxillaris - Centro Odontológico Especializado</strong></p>
+            <p><strong>ODONTOLOGIA FUNCIONAL EIRL</strong></p>
+        </div>
+
+        <div class="actions">
+            <a href="index.html" class="btn" style="background: #e18cbf; color: white; text-decoration: none; display: inline-block; margin-right: 10px;">← Volver al Inicio</a>
+            <button class="btn btn-print" onclick="window.print()">Imprimir / Guardar PDF</button>
+        </div>
+    </div>
+
+    <script>
+        // Establecer fecha de firma automáticamente
+        window.addEventListener('DOMContentLoaded', function() {
+            const fecha = new Date();
+            const meses = ['enero', 'febrero', 'marzo', 'abril', 'mayo', 'junio', 
+                          'julio', 'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'];
+            
+            const diaInput = document.getElementById('fecha-dia');
+            const mesInput = document.getElementById('fecha-mes');
+            const anioInput = document.getElementById('fecha-anio');
+
+            if (diaInput && !diaInput.value) {
+                diaInput.value = fecha.getDate().toString();
+            }
+            if (mesInput && !mesInput.value) {
+                mesInput.value = meses[fecha.getMonth()];
+            }
+            if (anioInput && !anioInput.value) {
+                anioInput.value = fecha.getFullYear().toString().slice(-2);
+            }
+        });
+
+        // Preparar para impresión: llenar campos vacíos con "No definido"
+        function prepararParaImpresion() {
+            const inputs = document.querySelectorAll('input[type="text"], input[type="date"]');
+            inputs.forEach(input => {
+                if (input && !input.value.trim() && input.id !== 'monto-pago') {
+                    input.setAttribute('data-empty', 'true');
+                    input.value = 'No definido';
+                    input.style.color = '#999';
+                    input.style.fontStyle = 'italic';
+                }
+            });
+            
+            // También llenar campos de firma
+            const firmaInputs = document.querySelectorAll('#firma-paciente, #firma-dni, #firma-parentesco, #firma-representante, #firma-dni-representante, #fecha-dia, #fecha-mes, #fecha-anio');
+            firmaInputs.forEach(input => {
+                if (input && !input.value.trim()) {
+                    input.setAttribute('data-empty', 'true');
+                    input.value = 'No definido';
+                    input.style.color = '#999';
+                    input.style.fontStyle = 'italic';
+                }
+            });
+        }
+
+        // Restaurar después de impresión
+        function restaurarDespuesImpresion() {
+            const inputs = document.querySelectorAll('input[type="text"], input[type="date"]');
+            inputs.forEach(input => {
+                if (input.getAttribute('data-empty') === 'true') {
+                    input.value = '';
+                    input.removeAttribute('data-empty');
+                    input.style.color = '';
+                    input.style.fontStyle = '';
+                }
+            });
+        }
+
+        window.addEventListener('beforeprint', prepararParaImpresion);
+        window.addEventListener('afterprint', restaurarDespuesImpresion);
+    </script>
+</body>
+</html>
